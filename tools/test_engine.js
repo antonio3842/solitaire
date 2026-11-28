@@ -1,7 +1,7 @@
 const fs = require('fs'), vm = require('vm');
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(__dirname + '/../www/data.js', 'utf8') + ';this.CATEGORIES=CATEGORIES;', ctx);
-const E = require('../src/engine.js');
+const E = require('../www/engine.js');
 const CATS = ctx.CATEGORIES;
 const N = +process.argv[2] || 200;
 const hist = []; let repeats = 0; const stats = { facile: 0, moyen: 0, difficile: 0 }; const slots = {}; let locks = 0, lockLevels = 0, t0 = Date.now(), maxT = 0, icons = 0, words = 0, mixed = 0;

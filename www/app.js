@@ -520,7 +520,7 @@
   function showEnd(win, reason, stars) {
     if (win) {
       const starRow = S.settings.zen ? '' : `<div class="stars">${IC.star(stars >= 1, 52)}${IC.star(stars >= 2, 66)}${IC.star(stars >= 3, 52)}</div>`;
-      const note = S.settings.zen ? 'Mode zen : pas d’étoiles.' : G.bonus ? 'Réussi avec des coups en plus : pas d’étoile.' : G.used ? `Aides utilisées : ${G.used} (une étoile en moins chacune).` : stars === 3 ? 'Parfait !' : 'Finissez avec plus de coups d’avance pour plus d’étoiles.';
+      const note = S.settings.zen ? 'Mode zen : pas d’étoiles.' : G.bonus ? 'Réussi avec des coups en plus : pas d’étoile.' : G.used ? `Aides utilisées : ${G.used} (une étoile en moins chacune).` : stars === 3 ? 'Parfait !' : `Faites ${G.level.solution} coups ou moins (le score du solveur) pour 3 étoiles.`;
       modal(`${starRow}<h2>Niveau ${G.n} réussi !</h2><p>${note}</p>
         <div class="mini"><div><b>${S.settings.zen ? '∞' : movesLeft()}</b><span>coups restants</span></div><div><b>${G.level.cards.filter(c => c.kind !== 'key').length}</b><span>cartes rangées</span></div><div><b>${G.st.moves}</b><span>coups joués</span></div></div>
         ${recapHtml()}

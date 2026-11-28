@@ -32,18 +32,18 @@ const Engine = (() => {
 
   const KEY_COLORS = ['rouge', 'bleu', 'vert'];
   const HISTORY_GAMES = 75;
-  const MAX_CATS_EXPORT = 9;
+  const MAX_CATS_EXPORT = 11;
 
   /* Plus difficile : plus de catégories que d'emplacements, plus de cartes cachées,
      et une marge de coups serrée par rapport à la meilleure solution trouvée. */
   /* Beaucoup plus de catégories que d'emplacements : il faut choisir lesquelles poser.
      La pioche reste assez grande pour servir de réserve, sinon les donnes sont insolubles. */
   const DIFF = {
-    facile:    { extra: [[1, 50], [2, 50]], k: [4, 6], tab: 0.55, factor: 1.20, locks: [[0, 50], [1, 50]] },
-    moyen:     { extra: [[2, 50], [3, 50]], k: [5, 7], tab: 0.60, factor: 1.10, locks: [[0, 30], [1, 50], [2, 20]] },
-    difficile: { extra: [[3, 60], [4, 40]], k: [6, 8], tab: 0.60, factor: 1.04, locks: [[0, 20], [1, 55], [2, 25]] },
+    facile:    { extra: [[2, 50], [3, 50]], k: [4, 6], tab: 0.55, factor: 1.12, slack: 2, locks: [[0, 40], [1, 60]] },
+    moyen:     { extra: [[3, 50], [4, 50]], k: [5, 7], tab: 0.55, factor: 1.05, slack: 1, locks: [[0, 20], [1, 50], [2, 30]] },
+    difficile: { extra: [[4, 50], [5, 35], [6, 15]], k: [6, 8], tab: 0.52, factor: 1.00, slack: 0, locks: [[0, 10], [1, 50], [2, 40]] },
   };
-  const MAX_CATS = 9;
+  const MAX_CATS = 11;
   const DIFF_WEIGHTS = [['facile', 20], ['moyen', 40], ['difficile', 40]];
 
   // ---------- Choix des catégories ----------
@@ -400,12 +400,17 @@ const Engine = (() => {
 
   const greedySolve = (level, r) => { const x = greedyFrom(level, newState(level), r); return x ? x.n : -1; };
 
-  function solveFull(level, seed, attempts = 30) {
+  /* Cherche la solution la plus courte possible : plusieurs largeurs de faisceau + essais gloutons.
+     Plus la solution de référence est courte, plus la limite de coups est réellement serrée. */
+  function solveFull(level, seed, attempts = 40) {
     const r = rng(seed ^ 0x9e3779b9);
     const st0 = newState(level);
     let best = beamFrom(level, st0, 50);
     if (!best) return null;
-    // quelques essais gloutons pour trouver éventuellement plus court
+    for (const w of [120, 200]) {
+      const x = beamFrom(level, st0, w, best.n);
+      if (x && x.n < best.n) best = x;
+    }
     for (let a = 0; a < attempts; a++) {
       const x = greedyFrom(level, st0, r);
       if (x && x.n < best.n) best = x;
@@ -431,7 +436,7 @@ const Engine = (() => {
         const best = sol.n;
         deal.seed = seed; deal.diff = diff; deal.solution = best;
         deal.path = sol.path.map(m => m.type === 'draw' ? { type: 'draw' } : { type: 'move', src: m.src, dst: m.dst });
-        deal.budget = Math.ceil(best * P.factor) + 2;
+        deal.budget = Math.ceil(best * P.factor) + P.slack;
         return deal;
       }
     }
@@ -464,9 +469,11 @@ const Engine = (() => {
     return false;
   }
 
+  /* 3 étoiles : aussi bien ou mieux que le solveur ; 2 : dans la première moitié de la marge. */
   function stars(level, st, used) {
-    const left = level.budget - st.moves;
-    let s = left / level.budget >= 0.30 ? 3 : left / level.budget >= 0.12 ? 2 : 1;
+    const sol = level.solution || level.budget;
+    const margin = Math.max(1, level.budget - sol);
+    let s = st.moves <= sol ? 3 : st.moves <= sol + margin / 2 ? 2 : 1;
     s -= used;
     return Math.max(1, s);
   }
