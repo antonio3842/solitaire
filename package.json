@@ -1,0 +1,17 @@
+{
+  "name": "solitaire-des-mots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solitaire des Mots — jeu de cartes et d'associations, hors ligne, sans pub",
+  "scripts": {
+    "build:data": "python3 tools/build_data.py",
+    "sync": "npx cap sync android",
+    "apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3"
+  }
+}

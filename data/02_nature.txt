@@ -1,0 +1,70 @@
+w;Animaux de la ferme;ferme;Vache,Cochon,Mouton,Chèvre,Poule,Âne,Cheval,Dindon
+w;Animaux de la savane;savane;Lion,Girafe,Zèbre,Éléphant,Hippopotame,Gazelle,Guépard,Hyène
+w;Animaux de la forêt;foret_animal;Cerf,Sanglier,Renard,Écureuil,Blaireau,Hérisson,Chevreuil,Lynx
+w;Animaux polaires;polaire;Ours blanc,Pingouin,Phoque,Morse,Renard arctique,Manchot,Narval,Caribou
+w;Animaux d'Australie;australie_animal;Kangourou,Koala,Wombat,Ornithorynque,Dingo,Émeu,Wallaby,Diable de Tasmanie
+w;Animaux de compagnie;compagnie;Chat,Chien,Hamster,Lapin,Cochon d'Inde,Perruche,Poisson rouge,Furet
+w;Races de chiens;chien;Labrador,Caniche,Berger allemand,Bouledogue,Teckel,Chihuahua,Husky,Beagle
+w;Races de chats;chat;Siamois,Persan,Maine coon,Sphynx,Chartreux,Bengal,Ragdoll,Sacré de Birmanie
+w;Races de chevaux;cheval;Pur-sang,Frison,Percheron,Mustang,Appaloosa,Camargue,Lipizzan,Shetland
+w;Oiseaux de nos jardins;oiseau;Moineau,Mésange,Merle,Rouge-gorge,Pinson,Pie,Étourneau,Tourterelle
+w;Rapaces;rapace;Aigle,Faucon,Buse,Épervier,Vautour,Hibou,Chouette,Milan
+w;Oiseaux exotiques;oiseau_exo;Perroquet,Toucan,Flamant rose,Colibri,Paon,Ara,Cacatoès,Oiseau de paradis
+w;Oiseaux marins;oiseau_mer;Mouette,Goéland,Cormoran,Macareux,Albatros,Fou de Bassan,Sterne,Pélican
+w;Insectes;insecte;Fourmi,Abeille,Coccinelle,Papillon,Libellule,Sauterelle,Scarabée,Moustique
+w;Papillons;insecte;Machaon,Monarque,Paon du jour,Vulcain,Citron,Morpho,Belle-dame,Piéride
+w;Araignées et cie;arachnide;Tarentule,Mygale,Veuve noire,Scorpion,Tique,Acarien,Faucheux,Épeire
+w;Reptiles;reptile;Serpent,Lézard,Crocodile,Tortue,Iguane,Caméléon,Alligator,Gecko
+w;Serpents;reptile;Cobra,Python,Vipère,Boa,Mamba,Anaconda,Couleuvre,Crotale
+w;Amphibiens;amphibien;Grenouille,Crapaud,Salamandre,Triton,Axolotl,Rainette,Sonneur,Pipa
+w;Animaux marins;marin;Dauphin,Baleine,Requin,Pieuvre,Méduse,Raie,Orque,Calmar
+w;Requins;marin;Requin blanc,Requin-marteau,Requin-tigre,Requin-baleine,Requin bouledogue,Mako,Grand requin bleu,Roussette
+w;Poissons d'aquarium;aquarium;Guppy,Néon,Scalaire,Combattant,Platy,Discus,Molly,Poisson-clown
+w;Coquillages;coquillage;Bigorneau,Coque,Palourde,Patelle,Couteau,Conque,Cauri,Nautile
+w;Primates;primate;Gorille,Chimpanzé,Orang-outan,Gibbon,Babouin,Ouistiti,Mandrill,Lémurien
+w;Félins;felin;Tigre,Panthère,Jaguar,Puma,Léopard,Ocelot,Serval,Caracal
+w;Rongeurs;rongeur;Souris,Rat,Castor,Marmotte,Gerbille,Chinchilla,Mulot,Loir
+w;Petits du monde animal;bebe_animal;Chaton,Chiot,Poussin,Agneau,Veau,Poulain,Faon,Lionceau
+w;Cris d'animaux;cri;Miauler,Aboyer,Hennir,Rugir,Bêler,Meugler,Hululer,Coasser
+w;Habitats d'animaux;habitat;Terrier,Nid,Ruche,Tanière,Fourmilière,Écurie,Clapier,Étable
+w;Animaux nocturnes;nocturne;Chauve-souris,Hibou,Chouette,Raton laveur,Opossum,Loris,Fennec,Engoulevent
+w;Animaux préhistoriques;prehisto;Mammouth,Tyrannosaure,Tricératops,Vélociraptor,Diplodocus,Ptérodactyle,Stégosaure,Smilodon
+w;Animaux mythiques;mythique;Dragon,Licorne,Phénix,Griffon,Pégase,Sphinx,Minotaure,Hydre
+w;Fleurs;fleur;Rose,Tulipe,Marguerite,Lys,Orchidée,Pivoine,Coquelicot,Tournesol
+w;Fleurs des champs;fleur;Bleuet,Pâquerette,Bouton d'or,Pissenlit,Trèfle,Myosotis,Primevère,Violette
+w;Arbres feuillus;arbre;Chêne,Hêtre,Érable,Bouleau,Châtaignier,Tilleul,Frêne,Peuplier
+w;Conifères;arbre;Sapin,Pin,Épicéa,Mélèze,Cèdre,If,Séquoia,Cyprès
+w;Plantes d'intérieur;plante;Ficus,Monstera,Cactus,Aloe vera,Orchidée,Pothos,Sansevieria,Yucca
+w;Plantes aquatiques;plante;Nénuphar,Lotus,Roseau,Jacinthe d'eau,Papyrus,Lentille d'eau,Iris des marais,Algue
+w;Parties d'un arbre;arbre_part;Racine,Tronc,Branche,Feuille,Écorce,Bourgeon,Cime,Sève
+w;Parties d'une fleur;fleur_part;Pétale,Sépale,Tige,Pistil,Étamine,Pollen,Corolle,Nectar
+w;Paysages;paysage;Montagne,Plaine,Vallée,Colline,Plateau,Désert,Forêt,Marais
+w;Reliefs côtiers;cote;Falaise,Plage,Dune,Crique,Baie,Presqu'île,Récif,Estuaire
+w;Cours d'eau;eau;Fleuve,Rivière,Ruisseau,Torrent,Canal,Affluent,Delta,Cascade
+w;Étendues d'eau;eau;Lac,Étang,Mare,Océan,Mer,Lagune,Réservoir,Marécage
+w;Phénomènes météo;meteo;Pluie,Neige,Grêle,Orage,Brouillard,Vent,Verglas,Arc-en-ciel
+w;Vents célèbres;vent;Mistral,Tramontane,Sirocco,Foehn,Alizé,Bise,Autan,Zéphyr
+w;Nuages;nuage;Cumulus,Cirrus,Stratus,Nimbus,Cumulonimbus,Altocumulus,Cirrostratus,Nimbostratus
+w;Catastrophes naturelles;catastrophe;Séisme,Tsunami,Ouragan,Tornade,Inondation,Avalanche,Éruption,Sécheresse
+w;Saisons et moments;saison;Printemps,Été,Automne,Hiver,Aube,Crépuscule,Midi,Minuit
+w;Pierres précieuses;gemme;Diamant,Rubis,Saphir,Émeraude,Topaze,Améthyste,Opale,Grenat
+w;Minéraux et roches;roche;Granit,Marbre,Calcaire,Basalte,Quartz,Ardoise,Grès,Silex
+w;Métaux;metal;Fer,Cuivre,Or,Argent,Zinc,Plomb,Étain,Aluminium
+w;Planètes;planete;Mercure,Vénus,Terre,Mars,Jupiter,Saturne,Uranus,Neptune
+w;Objets célestes;espace;Étoile,Comète,Astéroïde,Galaxie,Nébuleuse,Météorite,Trou noir,Quasar
+w;Constellations;constellation;Orion,Cassiopée,Grande Ourse,Petite Ourse,Andromède,Pégase,Cygne,Lyre
+w;Lunes du système solaire;lune;Io,Europe,Ganymède,Callisto,Titan,Encelade,Triton,Phobos
+w;Volcans célèbres;volcan;Etna,Vésuve,Fuji,Kilimandjaro,Krakatoa,Stromboli,Piton de la Fournaise,Montagne Pelée
+w;Déserts;desert;Sahara,Gobi,Atacama,Kalahari,Namib,Mojave,Thar,Taklamakan
+w;Forêts et biomes;biome;Taïga,Toundra,Savane,Steppe,Jungle,Mangrove,Prairie,Maquis
+w;Éléments chimiques;chimie;Hydrogène,Oxygène,Carbone,Azote,Hélium,Sodium,Calcium,Chlore
+w;Énergies;energie;Solaire,Éolien,Nucléaire,Hydraulique,Géothermie,Charbon,Pétrole,Biomasse
+w;Jardinage;jardin;Bêche,Râteau,Arrosoir,Sécateur,Brouette,Binette,Tondeuse,Serfouette
+w;Insectes du jardin;insecte;Puceron,Limace,Escargot,Doryphore,Hanneton,Perce-oreille,Cloporte,Lombric
+w;Couleurs d'automne;couleur;Ocre,Rouille,Bordeaux,Cuivré,Mordoré,Fauve,Brun,Acajou
+w;Animaux de montagne;montagne_animal;Bouquetin,Chamois,Marmotte,Gypaète,Lagopède,Yak,Lama,Panda roux
+w;Animaux d'Afrique;afrique_animal;Rhinocéros,Gnou,Okapi,Suricate,Phacochère,Antilope,Buffle,Mandrill
+w;Animaux d'Amérique;amerique_animal;Bison,Tatou,Paresseux,Raton laveur,Coyote,Mouffette,Puma,Alpaga
+w;Animaux d'Asie;asie_animal;Panda,Tigre du Bengale,Yack,Dragon de Komodo,Tapir,Orang-outan,Pangolin,Gibbon
+w;Animaux à carapace;carapace;Tortue,Tatou,Homard,Crabe,Escargot,Pangolin,Scarabée,Bernard-l'ermite
+w;Animaux à plumes noires;noir_animal;Corbeau,Corneille,Merle,Choucas,Freux,Cygne noir,Cormoran,Martinet

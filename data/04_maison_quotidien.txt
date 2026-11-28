@@ -1,0 +1,75 @@
+w;Pièces de la maison;piece;Cuisine,Salon,Chambre,Salle de bain,Grenier,Cave,Garage,Buanderie
+w;Meubles;meuble;Table,Chaise,Armoire,Canapé,Commode,Lit,Bibliothèque,Buffet
+w;Salle de bain;sdb;Baignoire,Douche,Lavabo,Miroir,Serviette,Savon,Shampoing,Peignoir
+w;Chambre à coucher;chambre;Oreiller,Couette,Drap,Matelas,Table de chevet,Réveil,Traversin,Plaid
+w;Outils de bricolage;outil;Marteau,Tournevis,Scie,Perceuse,Clé à molette,Pince,Niveau,Mètre
+w;Quincaillerie;outil;Vis,Clou,Boulon,Écrou,Cheville,Rondelle,Agrafe,Charnière
+w;Produits ménagers;menage;Éponge,Balai,Serpillière,Aspirateur,Plumeau,Javel,Seau,Raclette
+w;Vêtements;vetement;Pantalon,Chemise,Pull,Robe,Jupe,Veste,Manteau,Short
+w;Sous-vêtements;vetement;Chaussette,Culotte,Caleçon,Soutien-gorge,Maillot de corps,Collant,Boxer,Débardeur
+w;Chaussures;chaussure;Basket,Botte,Sandale,Escarpin,Mocassin,Tong,Pantoufle,Espadrille
+w;Chapeaux;chapeau;Casquette,Béret,Bonnet,Chapeau de paille,Haut-de-forme,Bob,Panama,Sombrero
+w;Accessoires de mode;accessoire;Ceinture,Écharpe,Gants,Cravate,Lunettes,Montre,Sac à main,Parapluie
+w;Bijoux;bijou;Bague,Collier,Bracelet,Boucles d'oreilles,Broche,Pendentif,Gourmette,Alliance
+w;Tissus;tissu;Coton,Soie,Laine,Lin,Velours,Jean,Satin,Cachemire
+w;Motifs;motif;Rayures,Carreaux,Pois,Fleuri,Écossais,Pied-de-poule,Léopard,Cachemire
+w;Maquillage;maquillage;Rouge à lèvres,Mascara,Fond de teint,Fard à paupières,Eyeliner,Blush,Poudre,Vernis
+w;Coiffures;coiffure;Chignon,Queue-de-cheval,Tresse,Frange,Carré,Crête,Dreadlocks,Couettes
+w;Fournitures scolaires;ecole;Cahier,Stylo,Crayon,Gomme,Règle,Trousse,Cartable,Compas
+w;Fournitures de bureau;bureau;Agrafeuse,Trombone,Classeur,Post-it,Surligneur,Perforatrice,Ciseaux,Scotch
+w;Matières scolaires;matiere;Mathématiques,Français,Histoire,Géographie,Physique,Chimie,Biologie,Philosophie
+w;Appareils électroniques;electronique;Smartphone,Tablette,Ordinateur,Télévision,Console,Enceinte,Casque,Montre connectée
+w;Composants d'ordinateur;informatique;Processeur,Carte mère,Mémoire vive,Disque dur,Carte graphique,Alimentation,Ventilateur,Boîtier
+w;Réseau informatique;reseau;Routeur,Switch,Pare-feu,Câble Ethernet,Wi-Fi,Adresse IP,VLAN,Serveur
+w;Langages de programmation;code;Python,Java,JavaScript,C++,Rust,PHP,SQL,PowerShell
+w;Logiciels et applis;appli;Navigateur,Tableur,Traitement de texte,Messagerie,Antivirus,Calendrier,Lecteur vidéo,Explorateur
+w;Réseaux et sites;web;Moteur de recherche,Blog,Forum,Wiki,Boutique en ligne,Réseau social,Webmail,Podcast
+w;Jouets;jouet;Poupée,Peluche,Toupie,Yo-yo,Cerf-volant,Ballon,Billes,Puzzle
+w;Jeux de société;jeu;Monopoly,Scrabble,Échecs,Dames,Cluedo,Uno,Trivial Pursuit,Dominos
+w;Pièces d'échecs;echecs;Roi,Dame,Tour,Fou,Cavalier,Pion,Échiquier,Roque
+w;Jeux de cartes;carte_jeu;Belote,Tarot,Poker,Bridge,Bataille,Solitaire,Rami,Président
+w;Cartes à jouer;carte_jeu;As,Roi,Dame,Valet,Joker,Cœur,Pique,Trèfle
+w;Jeux de cour d'école;cour;Marelle,Chat perché,Cache-cache,Corde à sauter,Billes,Élastique,Ballon prisonnier,Un deux trois soleil
+w;Fêtes et célébrations;fete;Noël,Pâques,Halloween,Carnaval,Nouvel An,Anniversaire,Mariage,Baptême
+w;Décorations de Noël;noel;Sapin,Guirlande,Boule,Étoile,Crèche,Couronne,Houx,Gui
+w;Fournitures de fête;fete;Ballon,Confettis,Cotillon,Serpentin,Bougie,Piñata,Chapeau pointu,Banderole
+w;Documents administratifs;admin;Passeport,Carte d'identité,Permis,Facture,Quittance,Attestation,Contrat,Fiche de paie
+w;Courrier;courrier;Lettre,Enveloppe,Timbre,Colis,Recommandé,Carte postale,Boîte aux lettres,Facteur
+w;Banque;banque;Compte,Chéquier,Carte bancaire,Virement,Prélèvement,Découvert,Épargne,Crédit
+w;Copropriété;copro;Syndic,Conseil syndical,Assemblée générale,Charges,Tantièmes,Règlement,Gardien,Parties communes
+w;Électricité;electricite;Prise,Interrupteur,Ampoule,Disjoncteur,Fusible,Rallonge,Câble,Compteur
+w;Plomberie;plomberie;Robinet,Tuyau,Siphon,Joint,Chauffe-eau,Évier,Vanne,Raccord
+w;Matériaux de construction;materiau;Brique,Béton,Parpaing,Plâtre,Bois,Acier,Verre,Tuile
+w;Toitures et façades;toit;Gouttière,Cheminée,Lucarne,Volet,Balcon,Corniche,Velux,Faîtage
+w;Couleurs;couleur;Rouge,Bleu,Vert,Jaune,Violet,Rose,Noir,Blanc
+w;Nuances de bleu;couleur;Azur,Marine,Turquoise,Cyan,Indigo,Cobalt,Outremer,Bleu ciel
+w;Nuances de rouge;couleur;Carmin,Écarlate,Vermillon,Pourpre,Grenat,Cerise,Bordeaux,Corail
+w;Formes géométriques;forme;Cercle,Carré,Triangle,Rectangle,Losange,Hexagone,Ovale,Trapèze
+w;Solides;forme;Cube,Sphère,Cylindre,Cône,Pyramide,Prisme,Tétraèdre,Pavé
+w;Unités de mesure;unite;Mètre,Litre,Gramme,Seconde,Ampère,Kelvin,Watt,Volt
+w;Instruments de mesure;mesure;Thermomètre,Balance,Chronomètre,Baromètre,Règle,Boussole,Compteur,Sablier
+w;Jours de la semaine;temps;Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche,Week-end
+w;Mois de l'année;temps;Janvier,Février,Mars,Avril,Mai,Juin,Juillet,Août
+w;Durées;duree;Seconde,Minute,Heure,Jour,Semaine,Mois,Année,Siècle
+w;Chiffres romains;nombre;I,V,X,L,C,D,M,IV
+w;Nombres en lettres;nombre;Un,Deux,Trois,Quatre,Cinq,Six,Sept,Huit
+w;Ordinaux;nombre;Premier,Deuxième,Troisième,Quatrième,Cinquième,Dixième,Centième,Dernier
+w;Contenants;contenant;Boîte,Bocal,Bouteille,Carton,Panier,Sac,Seau,Pot
+w;Bagages;voyage;Valise,Sac à dos,Trousse de toilette,Cabas,Malle,Vanity,Sacoche,Bagage cabine
+w;Hébergements;voyage;Hôtel,Camping,Gîte,Auberge,Chambre d'hôtes,Refuge,Motel,Bungalow
+w;Camping;camping;Tente,Sac de couchage,Réchaud,Lampe frontale,Glacière,Matelas gonflable,Piquet,Gourde
+w;Plage;plage_obj;Parasol,Serviette,Crème solaire,Seau,Pelle,Bouée,Masque,Palmes
+w;Hygiène;hygiene;Brosse à dents,Dentifrice,Peigne,Déodorant,Coton-tige,Rasoir,Gel douche,Mouchoir
+w;Pharmacie;pharmacie;Pansement,Compresse,Thermomètre,Sirop,Comprimé,Pommade,Seringue,Bandage
+w;Parties du corps;corps;Tête,Bras,Jambe,Main,Pied,Genou,Coude,Épaule
+w;Visage;corps;Nez,Bouche,Œil,Oreille,Front,Joue,Menton,Sourcil
+w;Organes;organe;Cœur,Poumon,Foie,Rein,Estomac,Cerveau,Intestin,Pancréas
+w;Os du corps;os;Fémur,Tibia,Crâne,Côte,Vertèbre,Clavicule,Omoplate,Rotule
+w;Doigts et ongles;doigt;Pouce,Index,Majeur,Annulaire,Auriculaire,Ongle,Phalange,Jointure
+w;Cinq sens;sens;Vue,Ouïe,Odorat,Goût,Toucher,Regard,Écoute,Saveur
+w;Émotions;emotion;Joie,Tristesse,Colère,Peur,Surprise,Dégoût,Fierté,Jalousie
+w;Qualités;qualite;Gentil,Honnête,Courageux,Patient,Généreux,Loyal,Curieux,Drôle
+w;Défauts;defaut;Paresseux,Jaloux,Avare,Égoïste,Menteur,Orgueilleux,Impatient,Têtu
+w;Famille;famille;Père,Mère,Frère,Sœur,Oncle,Tante,Cousin,Grand-mère
+w;Âges de la vie;age;Bébé,Enfant,Adolescent,Adulte,Senior,Nourrisson,Bambin,Centenaire
+w;Moyens de paiement;paiement;Espèces,Carte bancaire,Chèque,Virement,Paiement mobile,Ticket-restaurant,Bon d'achat,Prélèvement

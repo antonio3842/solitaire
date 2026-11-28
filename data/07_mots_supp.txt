@@ -1,0 +1,19 @@
+w;Accessoires de cuisine;ustensile;Planche à découper,Tablier,Manique,Minuteur,Balance,Entonnoir,Mandoline,Presse-ail
+w;Desserts de grand-mère;dessert;Riz au lait,Crème caramel,Île flottante,Œufs à la neige,Mousse au chocolat,Pain perdu,Crème brûlée,Clafoutis
+w;Apéritif;apero;Olives,Tapenade,Houmous,Toasts,Gougères,Verrines,Cacahuètes,Saucisson
+w;Barbecue;barbecue;Brochette,Merguez,Charbon,Grille,Pince,Marinade,Côtelette,Allume-feu
+w;Pique-nique;piquenique;Nappe,Panier,Sandwich,Thermos,Glacière,Couverture,Salade composée,Gobelet
+w;Fruits à noyau;fruit;Pêche,Nectarine,Brugnon,Abricot,Mirabelle,Reine-claude,Olive,Datte
+w;Légumes du soleil;legume;Tomate,Aubergine,Poivron,Courgette,Artichaut,Fenouil,Ail,Oignon
+w;Choux;legume;Chou-fleur,Brocoli,Chou rouge,Chou de Bruxelles,Chou frisé,Chou chinois,Chou-rave,Romanesco
+w;Animaux qui volent;vol_animal;Chauve-souris,Libellule,Abeille,Aigle,Hirondelle,Écureuil volant,Poisson volant,Coccinelle
+w;Animaux rayés;raye;Zèbre,Tigre,Okapi,Moufette,Abeille,Poisson-clown,Tamia,Raton laveur
+w;Oiseaux de basse-cour;bassecour;Poule,Coq,Canard,Oie,Pintade,Dindon,Caille,Paon
+w;Lieux de vacances;vacances;Plage,Montagne,Campagne,Croisière,Club,Camping,Thalasso,Parc d'attractions
+w;Attractions de fête foraine;foraine;Grande roue,Manège,Autos tamponneuses,Train fantôme,Barbe à papa,Pêche aux canards,Chenille,Montagnes russes
+w;Mariage;mariage;Mariée,Témoin,Alliance,Voile,Dragées,Pièce montée,Bouquet,Lune de miel
+w;Noël – personnages;noel;Père Noël,Lutin,Renne,Rodolphe,Bonhomme de neige,Ange,Rois mages,Mère Noël
+w;Halloween;halloween;Citrouille,Fantôme,Sorcière,Squelette,Chauve-souris,Bonbons,Momie,Toile d'araignée
+w;Pâques;paques;Œuf,Cloche,Lapin,Chocolat,Poussin,Agneau,Chasse aux œufs,Rameaux
+w;Chasse au trésor;tresor;Carte,Coffre,Énigme,Indice,Boussole,Pelle,Croix,Pièces d'or
+w;Fromages de chèvre;fromage;Crottin,Valençay,Sainte-Maure,Rocamadour,Pélardon,Picodon,Chabichou,Selles-sur-Cher

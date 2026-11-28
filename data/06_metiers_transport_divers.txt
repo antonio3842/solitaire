@@ -1,0 +1,70 @@
+w;Métiers de la santé;metier;Médecin,Infirmier,Dentiste,Kinésithérapeute,Pharmacien,Sage-femme,Chirurgien,Ambulancier
+w;Métiers du bâtiment;metier;Maçon,Charpentier,Couvreur,Plombier,Électricien,Peintre,Carreleur,Menuisier
+w;Métiers de l'uniforme;metier;Policier,Pompier,Gendarme,Militaire,Douanier,Pilote,Hôtesse de l'air,Gardien
+w;Métiers de l'informatique;metier;Développeur,Administrateur réseau,Technicien,Ingénieur,Analyste,Architecte cloud,Testeur,Data scientist
+w;Métiers artistiques;metier;Musicien,Peintre,Sculpteur,Danseur,Comédien,Photographe,Illustrateur,Chanteur
+w;Métiers de la terre;metier;Agriculteur,Viticulteur,Maraîcher,Éleveur,Apiculteur,Berger,Jardinier,Bûcheron
+w;Métiers de la mer;metier;Marin,Pêcheur,Capitaine,Plongeur,Ostréiculteur,Docker,Gardien de phare,Sauveteur
+w;Métiers du droit;metier;Avocat,Juge,Notaire,Huissier,Greffier,Procureur,Juriste,Médiateur
+w;Métiers de l'enseignement;metier;Professeur,Instituteur,Directeur,Surveillant,Formateur,Recteur,Documentaliste,Proviseur
+w;Grades militaires;grade;Soldat,Caporal,Sergent,Lieutenant,Capitaine,Commandant,Colonel,Général
+w;Voitures – parties;voiture;Volant,Pédale,Capot,Coffre,Pare-brise,Rétroviseur,Pneu,Phare
+w;Marques de voitures;marque_auto;Renault,Peugeot,Citroën,Toyota,Volkswagen,Ferrari,Fiat,Tesla
+w;Véhicules routiers;vehicule;Voiture,Camion,Bus,Moto,Scooter,Vélo,Tracteur,Camionnette
+w;Véhicules d'urgence;vehicule;Ambulance,Camion de pompiers,Voiture de police,SAMU,Dépanneuse,Hélicoptère,Fourgon,Moto de police
+w;Transports en commun;transport;Métro,Tramway,Bus,RER,Train,Téléphérique,Funiculaire,Navette
+w;Bateaux;bateau;Voilier,Paquebot,Chalutier,Péniche,Canoë,Yacht,Catamaran,Sous-marin
+w;Aéronefs;avion;Avion,Hélicoptère,Planeur,Montgolfière,Dirigeable,Drone,Hydravion,ULM
+w;Aéroport;aeroport;Piste,Terminal,Embarquement,Douane,Tapis à bagages,Tour de contrôle,Hangar,Passerelle
+w;Gare et train;train;Quai,Voie,Wagon,Locomotive,Contrôleur,Billet,Composteur,Correspondance
+w;Code de la route;route_code;Stop,Feu rouge,Priorité,Rond-point,Passage piéton,Sens interdit,Limitation,Céder le passage
+w;Carburants;carburant;Essence,Gazole,Électricité,Hydrogène,GPL,Éthanol,Kérosène,Biodiesel
+w;Espace et astronautique;astro;Fusée,Satellite,Station spatiale,Astronaute,Combinaison,Navette,Lanceur,Module lunaire
+w;Pompiers;pompier;Lance,Échelle,Casque,Extincteur,Caserne,Sirène,Tuyau,Hache
+w;Police et justice;police;Menottes,Enquête,Commissariat,Témoin,Suspect,Tribunal,Verdict,Plainte
+w;Hôpital;hopital;Urgences,Brancard,Bloc opératoire,Radio,Perfusion,Ordonnance,Chambre,Pansement
+w;Élections et vie publique;politique;Vote,Urne,Bulletin,Candidat,Mandat,Scrutin,Isoloir,Programme
+w;Institutions françaises;institution;Assemblée nationale,Sénat,Élysée,Matignon,Conseil d'État,Cour des comptes,Mairie,Préfecture
+w;Mots d'ados;argot;Ouf,Chelou,Relou,Kiffer,Bader,Thune,Wesh,Grave
+w;Synonymes de content;synonyme;Heureux,Ravi,Joyeux,Satisfait,Comblé,Enchanté,Radieux,Euphorique
+w;Synonymes de triste;synonyme;Malheureux,Morose,Mélancolique,Abattu,Chagriné,Déprimé,Peiné,Sombre
+w;Synonymes de grand;synonyme;Immense,Énorme,Gigantesque,Vaste,Colossal,Géant,Haut,Démesuré
+w;Synonymes de petit;synonyme;Minuscule,Menu,Infime,Nain,Microscopique,Réduit,Exigu,Riquiqui
+w;Synonymes de rapide;synonyme;Vif,Prompt,Véloce,Express,Fulgurant,Hâtif,Agile,Preste
+w;Mots qui riment en -tion;rime;Action,Nation,Station,Passion,Lotion,Potion,Émotion,Mention
+w;Mots en -ette;rime;Fourchette,Bicyclette,Allumette,Chaussette,Trompette,Galette,Raquette,Brouette
+w;Onomatopées;onomatopee;Boum,Paf,Splash,Vroum,Atchoum,Miaou,Tic-tac,Ding-dong
+w;Mots anglais du quotidien;anglicisme;Week-end,Parking,Shopping,Email,Selfie,Smartphone,Fast-food,Babysitter
+w;Mots d'origine arabe;etymologie;Sucre,Café,Algèbre,Chiffre,Magasin,Matelas,Jupe,Hasard
+w;Mots d'origine italienne;etymologie;Banque,Balcon,Concert,Ballon,Caprice,Soldat,Pantalon,Façade
+w;Signes de ponctuation;ponctuation;Point,Virgule,Point-virgule,Deux-points,Guillemets,Tiret,Parenthèse,Point d'exclamation
+w;Natures de mots;grammaire;Nom,Verbe,Adjectif,Adverbe,Pronom,Préposition,Conjonction,Déterminant
+w;Temps de conjugaison;grammaire;Présent,Imparfait,Passé simple,Futur,Passé composé,Plus-que-parfait,Conditionnel,Subjonctif
+w;Verbes de mouvement;verbe;Courir,Marcher,Sauter,Nager,Grimper,Ramper,Glisser,Voler
+w;Verbes de cuisine;verbe;Éplucher,Émincer,Hacher,Mélanger,Fouetter,Pétrir,Napper,Flamber
+w;Verbes de la parole;verbe;Dire,Crier,Chuchoter,Murmurer,Bavarder,Hurler,Bégayer,Annoncer
+w;Mots doux;mot_doux;Chéri,Mon cœur,Ma puce,Doudou,Trésor,Bichette,Loulou,Mon ange
+w;Prénoms masculins;prenom;Lucas,Hugo,Louis,Gabriel,Arthur,Jules,Léo,Nathan
+w;Prénoms féminins;prenom;Emma,Jade,Louise,Alice,Chloé,Léa,Manon,Inès
+w;Superstitions;superstition;Trèfle à 4 feuilles,Chat noir,Miroir brisé,Échelle,Vendredi 13,Fer à cheval,Toucher du bois,Sel renversé
+w;Émoticônes en mots;emoji_mot;Sourire,Clin d'œil,Pouce levé,Cœur,Larme,Rire,Bisou,Colère
+w;Sigles français;sigle;SNCF,RATP,TGV,SMIC,TVA,ONU,OTAN,UE
+w;Sigles informatiques;sigle_info;HTTP,DNS,USB,RAM,CPU,VPN,PDF,LAN
+w;Protocoles réseau;protocole;TCP,UDP,HTTPS,SSH,FTP,SMTP,DHCP,BGP
+w;Cybersécurité;cyber;Hameçonnage,Rançongiciel,Pare-feu,Mot de passe,Chiffrement,Antivirus,Sauvegarde,Authentification
+w;Monnaie et argent;argent;Pièce,Billet,Monnaie,Tirelire,Portefeuille,Porte-monnaie,Coffre-fort,Distributeur
+w;Bourse et économie;economie;Action,Obligation,Dividende,Inflation,Taux,Bilan,Croissance,Récession
+w;Couleurs des chevaux;robe_cheval;Alezan,Bai,Gris,Pie,Isabelle,Palomino,Rouan,Noir
+w;Chiens de dessins animés;personnage;Scooby-Doo,Pluto,Snoopy,Idéfix,Milou,Rantanplan,Bill,Pongo
+w;Personnages de BD franco-belge;personnage;Tintin,Astérix,Obélix,Spirou,Gaston,Lucky Luke,Boule,Achille Talon
+w;Univers de l'aviation;avion;Cockpit,Aile,Réacteur,Train d'atterrissage,Hublot,Gouvernail,Fuselage,Hélice
+w;Contrôle aérien;atc;Piste,Altitude,Cap,Approche,Décollage,Atterrissage,Fréquence,Transpondeur
+w;Navigation maritime;navigation;Bâbord,Tribord,Proue,Poupe,Ancre,Mât,Gouvernail,Boussole
+w;Météo – instruments;meteo_inst;Baromètre,Anémomètre,Pluviomètre,Girouette,Hygromètre,Thermomètre,Radar,Ballon-sonde
+w;Bruits de la maison;bruit;Grincement,Ronronnement,Tic-tac,Sonnerie,Clapotis,Bourdonnement,Craquement,Sifflement
+w;Matières plastiques et souples;matiere_souple;Caoutchouc,Plastique,Mousse,Silicone,Latex,Néoprène,Vinyle,Nylon
+w;Objets du sac à main;sac;Clés,Portefeuille,Mouchoirs,Rouge à lèvres,Téléphone,Lunettes,Agenda,Chargeur
+w;Mobilier urbain;urbain;Banc,Lampadaire,Abribus,Fontaine,Poubelle,Horodateur,Borne,Kiosque
+w;Panneaux de signalisation;route_code;Stop,Sens unique,Danger,Interdiction,Obligation,Indication,Travaux,Zone 30
+w;Jeux de casino;casino;Roulette,Blackjack,Poker,Machine à sous,Baccara,Craps,Keno,Loto
+w;Jeux de hasard;hasard;Dé,Loto,Tombola,Pile ou face,Grattage,Loterie,Bingo,Courses hippiques

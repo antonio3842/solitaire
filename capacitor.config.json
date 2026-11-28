@@ -1,0 +1,6 @@
+{
+  "appId": "fr.antoine.solitairedesmots",
+  "appName": "Solitaire des Mots",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0F3D3A" }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Solitaire des Mots</string>
+    <string name="title_activity_main">Solitaire des Mots</string>
+    <string name="package_name">fr.antoine.solitairedesmots</string>
+    <string name="custom_url_scheme">fr.antoine.solitairedesmots</string>
+</resources>

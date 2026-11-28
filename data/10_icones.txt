@@ -1,0 +1,91 @@
+i;Fruits;i_fruit;🍎,🍐,🍊,🍋,🍌,🍉,🍇,🍓
+i;Fruits (bis);i_fruit;🍒,🍑,🥭,🍍,🥥,🥝,🍈,🫐
+i;Légumes;i_legume;🥕,🌽,🥦,🥒,🍆,🥔,🧅,🧄
+i;Plats salés;i_plat;🍕,🍔,🌭,🌮,🌯,🥪,🍝,🥘
+i;Cuisine asiatique;i_plat;🍣,🍜,🍱,🍙,🥟,🍤,🍛,🥠
+i;Desserts;i_dessert;🍰,🎂,🧁,🍩,🍪,🍦,🍫,🍮
+i;Boissons;i_boisson;☕,🍵,🥛,🧃,🥤,🍺,🍷,🍹
+i;Petit-déjeuner;i_petitdej;🥐,🥞,🧇,🥯,🍳,🥓,🧈,🍞
+i;Animaux de la ferme;i_ferme;🐄,🐖,🐑,🐐,🐓,🐎,🦆,🐇
+i;Animaux sauvages;i_sauvage;🦁,🐯,🐘,🦒,🦓,🦏,🦛,🐆
+i;Animaux de la forêt;i_foret;🦊,🦌,🐻,🐿️,🦔,🦉,🐗,🦡
+i;Animaux marins;i_marin;🐬,🐳,🦈,🐙,🦑,🐠,🦀,🦞
+i;Oiseaux;i_oiseau;🐦,🦅,🦜,🦩,🦢,🐧,🦚,🦃
+i;Insectes;i_insecte;🐝,🐞,🦋,🐜,🦗,🕷️,🐛,🦟
+i;Reptiles et amphibiens;i_reptile;🐍,🐢,🦎,🐊,🐸,🦖,🦕,🐉
+i;Têtes d'animaux;i_tete;🐶,🐱,🐭,🐹,🐰,🐼,🐨,🐮
+i;Fleurs et plantes;i_fleur;🌹,🌷,🌻,🌼,🌸,🌺,💐,🌵
+i;Arbres et feuilles;i_arbre;🌲,🌳,🌴,🍁,🍂,🍃,🌿,🍀
+i;Météo;i_meteo;☀️,🌧️,⛈️,❄️,🌈,🌪️,🌫️,⛅
+i;Ciel et espace;i_espace;🌙,⭐,☄️,🪐,🌍,🚀,🛰️,🌌
+i;Phases de la Lune;i_lune;🌑,🌒,🌓,🌔,🌕,🌖,🌗,🌘
+i;Sports de balle;i_sport;⚽,🏀,🏈,⚾,🎾,🏐,🏉,🎱
+i;Sports divers;i_sport2;🏓,🏸,🥊,⛳,🏒,🥋,🎿,⛸️
+i;Sportifs;i_sportif;🏊,🚴,🏄,🧗,🤸,🏇,⛹️,🤺
+i;Instruments de musique;i_musique;🎸,🎹,🎺,🎻,🥁,🎷,🪕,🪗
+i;Voitures et routes;i_auto;🚗,🚕,🚙,🚌,🚑,🚒,🚓,🚚
+i;Transports;i_transport;✈️,🚁,🚂,🚢,⛵,🚲,🛵,🚀
+i;Vêtements;i_vetement;👕,👖,👗,🧥,👔,🧦,🩳,👘
+i;Chaussures et chapeaux;i_chaussure;👟,👠,👢,🥾,👞,🎩,👒,🧢
+i;Accessoires;i_accessoire;👓,🕶️,🎒,👜,💍,⌚,🧣,🧤
+i;Outils;i_outil;🔨,🪛,🔧,🪚,⛏️,🪓,🔩,🧰
+i;Objets de bureau;i_bureau;✏️,🖊️,📎,📌,✂️,📏,📐,🗂️
+i;Électronique;i_electronique;📱,💻,🖥️,⌨️,🖱️,🖨️,📷,🎧
+i;Maison;i_maison;🛏️,🛋️,🚪,🪑,🚽,🛁,🪞,🪟
+i;Cuisine – objets;i_cuisine;🍴,🥄,🔪,🍳,🥣,🫖,🧂,🥢
+i;Fêtes;i_fete;🎉,🎈,🎁,🎂,🎊,🎆,🪅,🥳
+i;Noël;i_noel;🎄,🎅,⛄,🦌,🔔,🕯️,🎁,🌟
+i;Halloween;i_halloween;🎃,👻,💀,🦇,🕸️,🧙,🧛,🧟
+i;Visages joyeux;i_visage;😀,😃,😄,😁,😆,😊,😂,🤣
+i;Visages tristes ou fâchés;i_visage2;😢,😭,😞,😠,😡,😤,😩,🥺
+i;Visages surpris;i_visage3;😮,😲,😱,🤯,😳,😯,🙀,😵
+i;Gestes de la main;i_main;👍,👎,👌,✌️,🤞,👏,🙏,👋
+i;Cœurs;i_coeur;❤️,🧡,💛,💚,💙,💜,🖤,🤍
+i;Cartes et jeux;i_jeu;🃏,🎲,♟️,🎯,🧩,🎮,🀄,🎰
+i;Signes du zodiaque;i_zodiaque;♈,♉,♊,♋,♌,♍,♎,♏
+i;Drapeaux d'Europe;i_drapeau;🇫🇷,🇩🇪,🇮🇹,🇪🇸,🇵🇹,🇧🇪,🇳🇱,🇬🇧
+i;Drapeaux d'Europe (bis);i_drapeau;🇸🇪,🇳🇴,🇫🇮,🇩🇰,🇵🇱,🇬🇷,🇮🇪,🇨🇭
+i;Drapeaux d'Afrique;i_drapeau;🇲🇦,🇩🇿,🇹🇳,🇸🇳,🇨🇮,🇨🇲,🇪🇬,🇿🇦
+i;Drapeaux d'Amérique;i_drapeau;🇺🇸,🇨🇦,🇲🇽,🇧🇷,🇦🇷,🇨🇱,🇨🇴,🇵🇪
+i;Drapeaux d'Asie;i_drapeau;🇯🇵,🇨🇳,🇰🇷,🇮🇳,🇹🇭,🇻🇳,🇮🇩,🇵🇭
+i;Drapeaux d'Océanie et îles;i_drapeau;🇦🇺,🇳🇿,🇫🇯,🇯🇲,🇨🇺,🇲🇺,🇲🇬,🇮🇸
+i;Monuments et lieux;i_lieu;🗼,🗽,🏰,🏯,⛩️,🕌,⛪,🗿
+i;Bâtiments;i_batiment;🏠,🏢,🏥,🏦,🏫,🏪,🏭,🏨
+i;Paysages;i_paysage;🏔️,🏖️,🏜️,🏝️,🌋,🏕️,🌅,🏞️
+i;Métiers;i_metier;👮,👨‍🚒,👨‍⚕️,👨‍🍳,👨‍🌾,👨‍🔧,👨‍🏫,👨‍🚀
+i;Personnages fantastiques;i_fantastique;🧚,🧜,🧞,🧝,🦸,🦹,🧙,🧌
+i;Familles;i_famille;👶,👦,👧,👨,👩,👴,👵,🧔
+i;Argent;i_argent;💰,💵,💶,💷,💴,💳,🪙,🏧
+i;Horloges;i_horloge;🕐,🕑,🕒,🕓,🕔,🕕,🕖,🕗
+i;Flèches;i_fleche;⬆️,⬇️,⬅️,➡️,↗️,↘️,↙️,↖️
+i;Formes de couleur;i_forme;🔴,🟠,🟡,🟢,🔵,🟣,🟤,⚫
+i;Carrés de couleur;i_forme2;🟥,🟧,🟨,🟩,🟦,🟪,🟫,⬛
+i;Nombres;i_nombre;1️⃣,2️⃣,3️⃣,4️⃣,5️⃣,6️⃣,7️⃣,8️⃣
+i;Médecine et santé;i_sante;💊,💉,🩺,🩹,🌡️,🦷,🩸,🧬
+i;Science;i_science;🔬,🔭,🧪,⚗️,🧲,🧫,⚛️,📡
+i;Livres et écriture;i_livre;📕,📗,📘,📙,📚,📖,📜,📝
+i;Courrier et communication;i_courrier;✉️,📨,📮,📦,📞,📠,📢,📣
+i;Cinéma et spectacle;i_spectacle;🎬,🎭,🎤,🎟️,🍿,🎪,🎨,🎞️
+i;Sécurité;i_securite;🔒,🔓,🔑,🛡️,🚨,🧯,⚠️,🚧
+i;Lumières et feu;i_lumiere;💡,🔦,🕯️,🔥,🏮,🪔,🎇,✨
+i;Nourriture de base;i_base;🍚,🧀,🥚,🥖,🥨,🍯,🥜,🌰
+i;Viandes et poissons;i_viande;🍗,🍖,🥩,🥓,🐟,🍤,🦐,🦪
+i;Sucreries;i_sucrerie;🍬,🍭,🍫,🍿,🍡,🥧,🍧,🍨
+i;Jouets;i_jouet;🧸,🪀,🪁,🎎,🪆,🚂,🎨,🛹
+i;Plage;i_plage;🏖️,⛱️,🩱,🩴,🐚,🌊,🏄,🦀
+i;Hiver;i_hiver;❄️,⛄,🎿,🧣,🧤,🛷,⛷️,🏂
+i;Jardin;i_jardin;🌱,🌾,🪴,🌻,🐌,🐛,🪱,🧺
+i;Nuit;i_nuit;🌙,⭐,🦉,🦇,🌃,😴,🛌,🌌
+i;Animaux de compagnie;i_compagnie;🐕,🐈,🐹,🐇,🐠,🦜,🐢,🐁
+i;Singes et primates;i_singe;🐒,🦍,🦧,🙈,🙉,🙊,🐵,🦥
+i;Mains et corps;i_corps;👁️,👂,👃,👄,🦶,🦵,💪,🧠
+i;Météo extrême;i_meteo2;🌪️,🌀,🌊,🔥,⚡,🌋,☔,🧊
+i;Voyage;i_voyage;🧳,🗺️,🧭,🎫,🛂,🏨,📸,🌍
+i;Restaurant;i_resto;🍽️,🥂,🍾,🧾,🥗,🍲,🍜,🥘
+i;Bricolage et chantier;i_chantier;🏗️,🧱,🪜,🚜,🦺,⛑️,🪣,🛠️
+i;Pierres et trésors;i_tresor;💎,👑,💍,🏆,🥇,🪙,🔮,📿
+i;Médailles et prix;i_prix;🥇,🥈,🥉,🏆,🏅,🎖️,🎗️,🏵️
+i;Pays : bâtiments du monde;i_lieu;🕍,🛕,🏟️,🎡,🎢,🗻,🌉,🌁
+i;Écoles et études;i_ecole;🎓,🏫,📐,🧮,🖍️,📓,🔢,🔤
+i;Sons et musique;i_son;🎵,🎶,🔔,🔊,📻,🎙️,🎼,🔇
+i;Directions et panneaux;i_panneau;⛔,🚫,🚸,🚳,🚭,♿,🅿️,🚻

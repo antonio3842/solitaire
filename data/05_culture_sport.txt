@@ -1,0 +1,70 @@
+w;Sports collectifs;sport;Football,Rugby,Basket,Handball,Volley,Hockey,Water-polo,Baseball
+w;Sports de raquette;sport;Tennis,Badminton,Squash,Ping-pong,Padel,Pelote basque,Racquetball,Speedminton
+w;Sports de combat;sport;Boxe,Judo,Karaté,Lutte,Taekwondo,Escrime,Sumo,Kick-boxing
+w;Sports nautiques;sport;Natation,Surf,Voile,Aviron,Kayak,Plongée,Kitesurf,Ski nautique
+w;Sports d'hiver;sport;Ski,Snowboard,Biathlon,Luge,Bobsleigh,Patinage,Curling,Skeleton
+w;Sports mécaniques;sport;Formule 1,Rallye,Moto GP,Karting,Motocross,Endurance,Drift,Trial
+w;Disciplines d'athlétisme;athle;Sprint,Marathon,Saut en longueur,Saut en hauteur,Lancer de javelot,Lancer du poids,Perche,Haies
+w;Gymnastique;gym;Barres asymétriques,Poutre,Sol,Cheval d'arçons,Anneaux,Trampoline,Saut de cheval,Barre fixe
+w;Équipement de football;foot;Crampons,Protège-tibias,Maillot,Ballon,Cage,Filet,Sifflet,Gants de gardien
+w;Postes au football;foot;Gardien,Défenseur,Milieu,Attaquant,Libéro,Ailier,Avant-centre,Arrière latéral
+w;Termes de tennis;tennis;Service,Revers,Coup droit,Volée,Smash,Ace,Jeu blanc,Tie-break
+w;Termes de rugby;rugby;Mêlée,Touche,Essai,Transformation,Drop,Plaquage,Ruck,Pénalité
+w;Clubs de football français;club;PSG,OM,OL,Lille,Nantes,Lens,Monaco,Rennes
+w;Compétitions sportives;competition;Jeux olympiques,Coupe du monde,Tour de France,Roland-Garros,Super Bowl,Six Nations,Euro,Wimbledon
+w;Matériel de sport;sport_obj;Haltère,Raquette,Ballon,Filet,Tapis,Corde,Kettlebell,Élastique
+w;Danses;danse;Valse,Tango,Salsa,Rock,Hip-hop,Flamenco,Ballet,Samba
+w;Instruments à cordes;instrument;Guitare,Violon,Violoncelle,Harpe,Contrebasse,Mandoline,Banjo,Alto
+w;Instruments à vent;instrument;Flûte,Trompette,Saxophone,Clarinette,Hautbois,Trombone,Cor,Basson
+w;Percussions;instrument;Batterie,Tambour,Djembé,Xylophone,Triangle,Cymbale,Maracas,Castagnettes
+w;Genres musicaux;musique;Rock,Jazz,Reggae,Rap,Blues,Classique,Électro,Funk
+w;Notes et solfège;musique;Do,Ré,Mi,Fa,Sol,La,Si,Clé de sol
+w;Termes musicaux;musique;Tempo,Mélodie,Harmonie,Rythme,Accord,Refrain,Couplet,Partition
+w;Compositeurs classiques;compositeur;Mozart,Beethoven,Bach,Chopin,Vivaldi,Debussy,Ravel,Tchaïkovski
+w;Peintres célèbres;peintre;Picasso,Van Gogh,Monet,Renoir,Cézanne,Matisse,Dalí,Rembrandt
+w;Courants artistiques;art;Impressionnisme,Cubisme,Surréalisme,Baroque,Romantisme,Pop art,Fauvisme,Art nouveau
+w;Matériel de peinture;art_obj;Pinceau,Palette,Chevalet,Toile,Gouache,Aquarelle,Fusain,Pastel
+w;Genres de films;cinema;Comédie,Western,Horreur,Science-fiction,Policier,Documentaire,Animation,Thriller
+w;Métiers du cinéma;cinema;Réalisateur,Acteur,Scénariste,Cadreur,Monteur,Producteur,Cascadeur,Maquilleur
+w;Genres littéraires;litterature;Roman,Poésie,Théâtre,Nouvelle,Conte,Fable,Essai,Biographie
+w;Écrivains français;ecrivain;Victor Hugo,Molière,Zola,Balzac,Camus,Proust,Voltaire,Flaubert
+w;Personnages de contes;conte;Cendrillon,Blanche-Neige,Pinocchio,Peter Pan,Petit Chaperon rouge,Barbe-Bleue,Raiponce,Petit Poucet
+w;Créatures fantastiques;fantastique;Elfe,Nain,Troll,Gobelin,Fée,Ogre,Sorcière,Vampire
+w;Dieux grecs;dieu;Zeus,Héra,Athéna,Apollon,Poséidon,Hadès,Arès,Aphrodite
+w;Dieux nordiques;dieu;Odin,Thor,Loki,Freyja,Baldr,Frigg,Heimdall,Tyr
+w;Dieux égyptiens;dieu;Râ,Osiris,Isis,Anubis,Horus,Seth,Thot,Bastet
+w;Héros de la mythologie;heros;Hercule,Ulysse,Achille,Persée,Thésée,Jason,Énée,Orphée
+w;Théâtre;theatre;Scène,Rideau,Coulisses,Loge,Acte,Réplique,Souffleur,Entracte
+w;Cirque;cirque;Clown,Jongleur,Acrobate,Dompteur,Trapéziste,Funambule,Chapiteau,Monsieur Loyal
+w;Magie;magie;Baguette,Chapeau,Lapin,Tour de cartes,Illusion,Prestidigitateur,Formule,Disparition
+w;Photographie;photo;Objectif,Flash,Trépied,Obturateur,Diaphragme,Mise au point,Pellicule,Zoom
+w;Presse et médias;media;Journal,Magazine,Radio,Télévision,Reportage,Éditorial,Interview,Une
+w;Jeux vidéo – genres;jeuvideo;Plateforme,RPG,FPS,Course,Stratégie,Simulation,Puzzle,Combat
+w;Jeux vidéo – termes;jeuvideo;Manette,Sauvegarde,Boss,Niveau,Bonus,Respawn,Inventaire,Quête
+w;Histoire – époques;histoire;Préhistoire,Antiquité,Moyen Âge,Renaissance,Révolution,Empire,Belle Époque,Années folles
+w;Moyen Âge;moyenage;Chevalier,Château fort,Donjon,Pont-levis,Seigneur,Écuyer,Troubadour,Croisade
+w;Armures et armes anciennes;moyenage;Heaume,Bouclier,Cotte de mailles,Épée,Lance,Arbalète,Hache,Masse d'armes
+w;Rois de France;roi;Clovis,Charlemagne,Saint Louis,François Ier,Henri IV,Louis XIV,Louis XVI,Philippe le Bel
+w;Antiquité romaine;rome;Gladiateur,Centurion,Légion,Forum,Sénat,Toge,Amphithéâtre,Aqueduc
+w;Égypte ancienne;egypte;Pharaon,Pyramide,Momie,Sphinx,Hiéroglyphe,Papyrus,Sarcophage,Scarabée
+w;Pirates;pirate;Corsaire,Trésor,Perroquet,Jambe de bois,Sabre,Longue-vue,Drapeau noir,Abordage
+w;Chevaliers de la Table ronde;table_ronde;Arthur,Lancelot,Perceval,Gauvain,Merlin,Guenièvre,Galaad,Excalibur
+w;Inventions;invention;Roue,Imprimerie,Téléphone,Ampoule,Boussole,Vaccin,Internet,Machine à vapeur
+w;Inventeurs et savants;savant;Newton,Einstein,Pasteur,Curie,Galilée,Darwin,Edison,Tesla
+w;Branches de la science;science;Biologie,Chimie,Physique,Astronomie,Géologie,Botanique,Zoologie,Génétique
+w;Mathématiques;math;Addition,Soustraction,Multiplication,Division,Fraction,Équation,Racine carrée,Pourcentage
+w;Matériel de laboratoire;labo;Éprouvette,Microscope,Pipette,Bécher,Erlenmeyer,Bec Bunsen,Burette,Fiole
+w;Religions et sagesses;religion;Christianisme,Islam,Judaïsme,Bouddhisme,Hindouisme,Taoïsme,Shintoïsme,Sikhisme
+w;Signes du zodiaque;zodiaque;Bélier,Taureau,Gémeaux,Cancer,Lion,Vierge,Balance,Scorpion
+w;Zodiaque chinois;zodiaque;Rat,Buffle,Tigre,Lièvre,Dragon,Serpent,Singe,Coq
+w;Super-pouvoirs;pouvoir;Invisibilité,Télépathie,Vol,Super-force,Téléportation,Invulnérabilité,Vitesse,Métamorphose
+w;Contes de Perrault;conte;Cendrillon,Belle au bois dormant,Chat botté,Petit Poucet,Peau d'âne,Riquet à la houppe,Barbe-Bleue,Fées
+w;Fables de La Fontaine;fable;Le Corbeau,Le Renard,La Cigale,La Fourmi,Le Lièvre,La Tortue,Le Loup,L'Agneau
+w;Échecs – termes;echecs;Échec,Mat,Pat,Gambit,Roque,Promotion,Prise en passant,Ouverture
+w;Arts martiaux;sport;Aïkido,Kung-fu,Capoeira,Krav-maga,Jiu-jitsu,Kendo,Muay-thaï,Sambo
+w;Cyclisme;velo;Peloton,Échappée,Maillot jaune,Contre-la-montre,Sprint,Col,Dérailleur,Bidon
+w;Équitation;equitation;Selle,Étrier,Bride,Cravache,Galop,Trot,Pas,Obstacle
+w;Pêche;peche;Canne,Hameçon,Moulinet,Appât,Bouchon,Épuisette,Leurre,Asticot
+w;Randonnée;rando;Sentier,Balisage,Carte,Bâtons,Sac à dos,Refuge,Gourde,Chaussures de marche
+w;Escalade;escalade;Baudrier,Mousqueton,Corde,Prise,Voie,Rappel,Magnésie,Dégaine
+w;Yoga et bien-être;bienetre;Méditation,Respiration,Posture,Relaxation,Massage,Sauna,Hammam,Spa
