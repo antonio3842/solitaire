@@ -1,0 +1,48 @@
+i;Agrumes et fruits jaunes;i_fruit;🍋,🍊,🍌,🍍,🥭,🍐,🍑,🍈
+i;Légumes verts;i_legume;🥦,🥒,🥬,🫑,🥗,🌱,🫒
+i;Pains et viennoiseries;i_base;🥐,🥖,🍞,🥨,🥯,🧇,🥞,🫓
+i;Goûters;i_sucre;🍪,🧁,🍩,🍫,🥧,🍰,🍮,🍯
+i;Animaux de la ferme (bis);i_animal;🐔,🐣,🐤,🐥,🦃,🦢,🐏,🐂
+i;Grands animaux;i_animal;🐘,🦣,🦏,🦛,🦒,🐫,🐪,🦬
+i;Petites bêtes;i_animal;🐌,🐛,🐜,🐝,🐞,🦗,🪲,🪳
+i;Poissons et cie;i_animal;🐟,🐠,🐡,🦈,🐳,🐋,🐬,🦭
+i;Félins et chiens;i_animal;🐱,🐈,🦁,🐯,🐅,🐆,🐕,🐩
+i;Vêtements d'hiver;i_vetement;🧥,🧣,🧤,🥾,🧦,🎿,👢,🧢
+i;Tenues d'été;i_vetement;👙,🩱,🩳,👒,🕶️,🩴,👕,👗
+i;Instruments (bis);i_musique;🎻,🎺,🎷,🪘,🪗,🎹,🥁,🎸
+i;Ustensiles de cuisine;i_cuisine;🍴,🥄,🔪,🥢,🫖,🍶,🥡,🧂
+i;Véhicules de chantier;i_auto;🚜,🏗️,🚛,🚚,🛻,🚐,🦺,🚧
+i;Deux-roues et petits véhicules;i_transport;🚲,🛴,🛵,🏍️,🛹,🛼,🦽,🛺
+i;Avions et ciel;i_transport;✈️,🛩️,🚁,🛸,🪂,🎈,🛰️,🚀
+i;Bateaux;i_transport;⛵,🚤,🛥️,🛳️,⛴️,🚢,🛶,⚓
+i;Trains et rails;i_transport;🚂,🚃,🚄,🚅,🚆,🚇,🚈,🚝
+i;Objets de la maison;i_maison;🧹,🧺,🧻,🧼,🪣,🧽,🪒,🧴
+i;Bricolage;i_outil;🔨,🪚,🔧,🪛,🔩,⚙️,🧲,🪜
+i;Électricité et énergie;i_energie;🔋,🔌,💡,⚡,🔦,☢️,♻️,🕯️
+i;Gestes et mains (bis);i_main;🤝,✋,🤚,🖐️,🤙,🤘,👊,✊
+i;Personnes en action;i_action;🏃,🚶,💃,🕺,🧘,🏋️,🤾,🧎
+i;Sports (bis);i_sport;🥅,🏹,🛷,🥌,🎳,🏏,🏑,🥍
+i;Récompenses;i_tresor;🏆,🥇,🎖️,🏅,👑,💎,🎗️,🏵️
+i;Fleurs (bis);i_fleur;🌸,🏵️,🌺,🌻,🌼,🌷,🥀,💮
+i;Planète et nature;i_nature;🌍,🌋,🏔️,🌊,🏜️,🏝️,🌲,🌵
+i;Objets de bureau (bis);i_bureau;📁,📂,🗃️,🗄️,📋,📅,📆,🗓️
+i;Communication;i_courrier;📱,☎️,📟,📠,📧,💬,📡,📶
+i;Écrans et médias;i_electronique;📺,📻,🎞️,📹,📼,💿,📀,🕹️
+i;Signes et symboles;i_symbole;✅,❌,❓,❗,⭕,🚫,💯,♾️
+i;Cartes et dés;i_jeu;🃏,🎴,🀄,🎲,♟️,🎯,🎳,🪀
+i;Bonbons et glaces;i_sucre;🍭,🍬,🍦,🍧,🍨,🍡,🥮,🍥
+i;Fruits de mer et crustacés;i_animal;🦀,🦞,🦐,🦑,🐙,🦪,🐚
+i;Drapeaux du monde;i_drapeau;🇷🇺,🇺🇦,🇹🇷,🇮🇱,🇸🇦,🇦🇪,🇵🇰,🇳🇬
+i;Drapeaux d'Afrique (bis);i_drapeau;🇰🇪,🇪🇹,🇬🇭,🇲🇱,🇬🇦,🇨🇩,🇦🇴,🇷🇼
+i;Drapeaux d'Amérique (bis);i_drapeau;🇻🇪,🇺🇾,🇵🇾,🇧🇴,🇪🇨,🇨🇷,🇵🇦,🇭🇹
+i;Drapeaux d'Europe (ter);i_drapeau;🇦🇹,🇨🇿,🇭🇺,🇷🇴,🇧🇬,🇭🇷,🇷🇸,🇸🇰
+i;Visages avec accessoires;i_visage;😎,🤓,🥸,🤠,🥳,😷,🤡,🤖
+i;Personnages;i_personnage;👸,🤴,👼,🎅,🤶,🧑‍🎄,🦸,🧛
+i;Bâtiments (bis);i_lieu;🏛️,🏟️,🏗️,🏘️,🏚️,🏡,🏤,💒
+i;Objets anciens;i_ancien;⏳,⌛,🕰️,📜,🪶,🗝️,🏺,⚱️
+i;Armes et protections;i_arme;🛡️,⚔️,🏹,🗡️,🪃,🪓,🔱,🪖
+i;Plantes du potager;i_legume;🍅,🥕,🌽,🥔,🧅,🧄,🍆,🌶️
+i;Météo (bis);i_meteo;🌤️,⛅,🌥️,🌦️,🌧️,🌨️,🌩️,🌬️
+i;Fêtes du monde;i_fete;🎎,🎏,🎐,🧧,🎑,🪔,🎋,🪅
+i;Jeux d'enfants;i_jouet;🪁,🪀,🧸,🎪,🎠,🧩,🪆,🎡
+i;Hygiène et soins;i_sante;🪥,🧴,🧼,🧽,🪒,💈,🛁,🚿

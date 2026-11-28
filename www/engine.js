@@ -32,15 +32,19 @@ const Engine = (() => {
 
   const KEY_COLORS = ['rouge', 'bleu', 'vert'];
   const HISTORY_GAMES = 75;
+  const MAX_CATS_EXPORT = 9;
 
   /* Plus difficile : plus de catégories que d'emplacements, plus de cartes cachées,
      et une marge de coups serrée par rapport à la meilleure solution trouvée. */
+  /* Beaucoup plus de catégories que d'emplacements : il faut choisir lesquelles poser.
+     La pioche reste assez grande pour servir de réserve, sinon les donnes sont insolubles. */
   const DIFF = {
-    facile:    { extra: [[0, 40], [1, 60]],         k: [4, 6], tab: 0.62, factor: 1.28, locks: [[0, 45], [1, 55]] },
-    moyen:     { extra: [[1, 60], [2, 40]],         k: [5, 7], tab: 0.72, factor: 1.14, locks: [[0, 30], [1, 45], [2, 25]] },
-    difficile: { extra: [[2, 100]],                 k: [6, 8], tab: 0.80, factor: 1.06, locks: [[0, 15], [1, 45], [2, 40]] },
+    facile:    { extra: [[1, 50], [2, 50]], k: [4, 6], tab: 0.55, factor: 1.20, locks: [[0, 50], [1, 50]] },
+    moyen:     { extra: [[2, 50], [3, 50]], k: [5, 7], tab: 0.60, factor: 1.10, locks: [[0, 30], [1, 50], [2, 20]] },
+    difficile: { extra: [[3, 60], [4, 40]], k: [6, 8], tab: 0.60, factor: 1.04, locks: [[0, 20], [1, 55], [2, 25]] },
   };
-  const DIFF_WEIGHTS = [['facile', 25], ['moyen', 45], ['difficile', 30]];
+  const MAX_CATS = 9;
+  const DIFF_WEIGHTS = [['facile', 20], ['moyen', 40], ['difficile', 40]];
 
   // ---------- Choix des catégories ----------
   function chooseCategories(r, CATS, count, recent) {
@@ -67,7 +71,7 @@ const Engine = (() => {
   /* Un niveau est un objet JSON autonome : il peut être sauvegardé et rejoué. */
   function buildDeal(r, CATS, diffName, S, catIdx) {
     const P = DIFF[diffName];
-    const T = S >= 5 ? 5 : 4;
+    const T = 5;
     const cards = [];
     const cats = catIdx.map((ci, n) => {
       const c = CATS[ci];
@@ -113,7 +117,12 @@ const Engine = (() => {
     };
     return st;
   }
-  const clone = (st) => JSON.parse(JSON.stringify(st));
+  const clone = (st) => ({
+    cols: st.cols.map(c => c.map(x => ({ id: x.id, up: x.up }))),
+    locks: st.locks.slice(), stock: st.stock.slice(), waste: st.waste.slice(),
+    slots: st.slots.map(x => x ? { cat: x.cat, n: x.n, last: x.last } : null),
+    done: st.done.slice(), moves: st.moves,
+  });
   const card = (level, id) => level.cards[id];
 
   /* Une pile déplaçable : des mots/icônes d'une même catégorie, éventuellement
@@ -283,12 +292,16 @@ const Engine = (() => {
     if (m.dst.type === 'slot') {
       if (st.slots[m.dst.s]) s = 100;
       else {
-        // poser une catégorie : mieux si ses mots sont visibles
-        let vis = 0;
-        const seen = (id) => { const c = card(level, id); if (c.kind === 'item' && c.cat === first.cat) vis++; };
-        if (st.waste.length) seen(st.waste[st.waste.length - 1]);
-        st.cols.forEach((col, c) => { if (!st.locks[c]) col.forEach(x => x.up && seen(x.id)); });
-        s = 45 + vis * 8 + (st.slots.filter(Boolean).length === 0 ? 10 : 0);
+        // poser une catégorie : mieux si ses cartes sont accessibles, pénalisé si elles sont enterrées
+        let vis = 0, hid = 0, stk = 0;
+        const cat = first.cat;
+        const isMine = (id) => { const c = card(level, id); return c.kind === 'item' && c.cat === cat; };
+        st.cols.forEach((col, c) => col.forEach(x => { if (isMine(x.id)) { if (x.up && !st.locks[c]) vis++; else hid++; } }));
+        for (const id of st.stock) if (isMine(id)) stk++;
+        for (const id of st.waste) if (isMine(id)) stk++;
+        const free = st.slots.filter(x => !x).length;
+        s = 40 + vis * 10 + stk * 4 - hid * 7 + (m.ids.length - 1) * 12;
+        if (free === 1) s -= 25; // garder un emplacement libre si possible
       }
     } else if (st.locks[m.dst.c]) s = 95;
     else {
@@ -331,15 +344,71 @@ const Engine = (() => {
     }
     return null;
   }
+  // ---------- Recherche en faisceau (solveur fort) ----------
+  function stateKey(st) {
+    let k = '';
+    for (const col of st.cols) { for (const x of col) k += (x.up ? 'u' : 'd') + x.id + ','; k += '|'; }
+    k += st.locks.join(',') + '|' + st.stock.join(',') + '|' + st.waste.join(',') + '|';
+    for (const sl of st.slots) k += sl ? sl.cat + ':' + sl.n + ',' : '-,';
+    return k;
+  }
+  function evaluate(level, st) {
+    let placed = 0, down = 0;
+    for (const sl of st.slots) if (sl) placed += sl.n;
+    for (const c of st.done) placed += level.cats[c].k + 1;
+    for (const col of st.cols) for (const x of col) if (!x.up) down++;
+    const locks = st.locks.filter(Boolean).length;
+    const free = st.slots.filter(x => !x).length;
+    // catégories posées dont les cartes sont accessibles (visibles ou dans la pioche)
+    let access = 0;
+    for (const sl of st.slots) if (sl) {
+      for (const col of st.cols) for (const x of col) { const c = level.cards[x.id]; if (c.kind === 'item' && c.cat === sl.cat) access += x.up ? 2 : -1; }
+      for (const id of st.stock) { const c = level.cards[id]; if (c.kind === 'item' && c.cat === sl.cat) access += 1; }
+    }
+    return placed * 12 + st.done.length * 20 - down * 5 - locks * 12 + free * 4 + access * 2;
+  }
+  function beamFrom(level, st0, width = 60, maxDepth = 500) {
+    let frontier = [{ st: st0, parent: null, move: null }];
+    const seen = new Set([stateKey(st0)]);
+    for (let depth = 0; depth < maxDepth && frontier.length; depth++) {
+      const next = [];
+      for (const node of frontier) {
+        for (const m of legalMoves(level, node.st)) {
+          if (m.type === 'move' && scoreMove(level, node.st, m, () => 0) < 0) continue;
+          const st = clone(node.st);
+          const res = apply(level, st, m);
+          if (!res.ok) continue;
+          const child = { st, parent: node, move: m };
+          if (res.win) {
+            const path = [];
+            for (let n = child; n.parent; n = n.parent) path.push(n.move);
+            path.reverse();
+            return { n: st.moves - st0.moves, first: path[0], path };
+          }
+          const k = stateKey(st);
+          if (seen.has(k)) continue;
+          seen.add(k);
+          child.h = evaluate(level, st);
+          next.push(child);
+        }
+      }
+      next.sort((a, b) => b.h - a.h);
+      frontier = next.slice(0, width);
+    }
+    return null;
+  }
+
   const greedySolve = (level, r) => { const x = greedyFrom(level, newState(level), r); return x ? x.n : -1; };
 
-  function solveFull(level, seed, attempts = 80) {
+  function solveFull(level, seed, attempts = 30) {
     const r = rng(seed ^ 0x9e3779b9);
-    let best = null;
     const st0 = newState(level);
+    let best = beamFrom(level, st0, 50);
+    if (!best) return null;
+    // quelques essais gloutons pour trouver éventuellement plus court
     for (let a = 0; a < attempts; a++) {
       const x = greedyFrom(level, st0, r);
-      if (x && (!best || x.n < best.n)) best = x;
+      if (x && x.n < best.n) best = x;
     }
     return best;
   }
@@ -350,11 +419,11 @@ const Engine = (() => {
     const r = rng(seed);
     let diff = weighted(r, DIFF_WEIGHTS);
     const S = randInt(r, 3, 6);
+    let relax = 0;
     for (let tries = 0; tries < 60; tries++) {
-      if (tries === 30 && diff === 'difficile') diff = 'moyen';
-      if (tries === 45) diff = 'facile';
+      if (tries > 0 && tries % 15 === 0) relax++; // donnes trop bloquées : une catégorie de moins
       const P = DIFF[diff];
-      const C = Math.min(6, S + weighted(r, P.extra));
+      const C = Math.max(S, Math.min(MAX_CATS, S + weighted(r, P.extra) - relax));
       const catIdx = chooseCategories(r, CATS, C, recent);
       const deal = buildDeal(r, CATS, diff, S, catIdx);
       const sol = solveFull(deal, seed + tries * 7919);
@@ -370,13 +439,14 @@ const Engine = (() => {
   }
 
   /* Indice : plus courte solution trouvée depuis l'état actuel (liste de coups), ou null. */
-  function plan(level, st, attempts = 120) {
+  function plan(level, st, attempts = 30) {
     const r = rng((st.moves + 1) * 2654435761);
     let best = null;
     for (let a = 0; a < attempts; a++) {
       const x = greedyFrom(level, st, r);
       if (x && (!best || x.n < best.n)) best = x;
     }
+    if (!best) best = beamFrom(level, st);
     return best ? best.path : null;
   }
   function hint(level, st, attempts = 30) {

@@ -1,0 +1,89 @@
+w;Métiers de la restauration;metier;Serveur,Cuisinier,Plongeur,Sommelier,Maître d'hôtel,Barman,Commis,Chef de rang
+w;Métiers de l'hôtellerie;metier;Réceptionniste,Concierge,Groom,Gouvernante,Bagagiste,Veilleur de nuit,Portier,Voiturier
+w;Métiers du transport;metier;Chauffeur,Routier,Livreur,Conducteur de train,Pilote de ligne,Contrôleur aérien,Taxi,Coursier
+w;Métiers du commerce;metier;Vendeur,Caissier,Commercial,Magasinier,Étalagiste,Manager,Acheteur,Représentant
+w;Métiers de la beauté;metier;Coiffeur,Esthéticienne,Barbier,Maquilleur,Manucure,Tatoueur,Parfumeur,Styliste
+w;Métiers du bois;metier;Ébéniste,Charpentier,Menuisier,Bûcheron,Luthier,Tourneur,Sculpteur sur bois,Scieur
+w;Métiers de la mode;metier;Couturier,Mannequin,Styliste,Modéliste,Brodeuse,Chapelier,Cordonnier,Tailleur
+w;Métiers de la finance;metier;Banquier,Comptable,Trader,Auditeur,Conseiller financier,Actuaire,Trésorier,Analyste financier
+w;Métiers de la communication;metier;Journaliste,Community manager,Graphiste,Rédacteur,Attaché de presse,Publicitaire,Photographe,Monteur vidéo
+w;Métiers anciens;metier;Forgeron,Rémouleur,Allumeur de réverbères,Porteur d'eau,Lavandière,Crieur public,Sabotier,Tonnelier
+w;Outils du jardinier;outil;Sécateur,Bêche,Fourche,Râteau,Plantoir,Taille-haie,Cisaille,Griffe
+w;Outils du peintre en bâtiment;outil;Rouleau,Pinceau,Bac à peinture,Bâche,Ruban de masquage,Spatule,Ponceuse,Escabeau
+w;Électroportatif;outil;Perceuse,Visseuse,Meuleuse,Scie sauteuse,Ponceuse,Défonceuse,Rabot électrique,Perforateur
+w;Pièces de vélo;velo;Guidon,Selle,Pédale,Chaîne,Dérailleur,Rayon,Frein,Garde-boue
+w;Pièces de moteur;moteur;Piston,Bougie,Vilebrequin,Soupape,Culasse,Courroie,Carburateur,Radiateur
+w;Deux-roues;vehicule;Vélo,Scooter,Moto,Trottinette,Mobylette,Vélo électrique,Side-car,Monocycle
+w;Trains célèbres;train;TGV,Orient-Express,Eurostar,Transsibérien,Shinkansen,Thalys,Glacier Express,Train jaune
+w;Navires célèbres;bateau;Titanic,Nautilus,Pourquoi-Pas,Calypso,Mayflower,Bounty,Queen Mary,Black Pearl
+w;Parties d'un bateau;navigation;Coque,Quille,Pont,Cabine,Hublot,Gouvernail,Étrave,Cale
+w;Voiles et gréement;navigation;Grand-voile,Foc,Spinnaker,Génois,Bôme,Hauban,Drisse,Écoute
+w;Nœuds marins;navigation;Nœud de chaise,Nœud plat,Demi-clé,Nœud de cabestan,Nœud de huit,Nœud de taquet,Nœud de vache,Nœud d'écoute
+w;Matériel informatique;informatique;Clavier,Souris,Écran,Imprimante,Webcam,Clé USB,Disque externe,Scanner
+w;Systèmes d'exploitation;informatique;Windows,Linux,macOS,Android,iOS,Ubuntu,Debian,ChromeOS
+w;Équipements réseau;reseau;Routeur,Commutateur,Point d'accès,Pare-feu,Modem,Répéteur,Contrôleur Wi-Fi,Baie de brassage
+w;Notions réseau;reseau;Sous-réseau,Passerelle,Masque,Port,Routage,Spanning tree,Agrégation,Trunk
+w;Commandes Cisco;reseau;enable,configure terminal,show run,write memory,interface,shutdown,ping,traceroute
+w;Formats de fichiers;informatique;PDF,JPEG,PNG,MP3,MP4,ZIP,DOCX,CSV
+w;Termes du codage;code;Variable,Fonction,Boucle,Condition,Tableau,Objet,Classe,Exception
+w;Réseaux sociaux;web;Facebook,Instagram,TikTok,X,Snapchat,LinkedIn,YouTube,Reddit
+w;Émissions et jeux télé;tele;Koh-Lanta,Pékin Express,Le Maillon faible,Fort Boyard,Motus,Pyramide,Top Chef,Secret Story
+w;Personnages de Fort Boyard;tele;Père Fouras,Passe-Partout,Passe-Muraille,Félindra,La Boule,Les tigres,Le geôlier,Monsieur Boo
+w;Héros de jeux vidéo;jeuvideo;Mario,Link,Sonic,Pikachu,Lara Croft,Master Chief,Kratos,Pac-Man
+w;Consoles de jeux;jeuvideo;PlayStation,Xbox,Switch,Game Boy,Mega Drive,Super Nintendo,Dreamcast,Wii
+w;Genres de musique française;musique;Chanson,Variété,Musette,Zouk,Rap français,Électro française,Yé-yé,Rock français
+w;Chanteurs français;chanteur;Édith Piaf,Jacques Brel,Charles Aznavour,Johnny Hallyday,Serge Gainsbourg,Georges Brassens,Mylène Farmer,Stromae
+w;Groupes de rock;groupe;Queen,Beatles,Rolling Stones,Nirvana,AC/DC,Pink Floyd,Metallica,U2
+w;Comédies musicales;spectacle;Notre-Dame de Paris,Les Misérables,Le Roi Lion,Starmania,Cats,Mamma Mia,Grease,Chicago
+w;Opéras célèbres;spectacle;Carmen,La Traviata,La Flûte enchantée,Tosca,Aida,Madame Butterfly,Don Giovanni,Les Noces de Figaro
+w;Ballets célèbres;spectacle;Le Lac des cygnes,Casse-Noisette,Giselle,Coppélia,Le Boléro,Don Quichotte,Roméo et Juliette,Le Sacre du printemps
+w;Peintures célèbres;tableau;La Joconde,La Nuit étoilée,Le Cri,Guernica,Les Nymphéas,Le Baiser,Le Radeau de la Méduse,Les Tournesols
+w;Sculpteurs;sculpteur;Rodin,Michel-Ange,Camille Claudel,Giacometti,Bartholdi,Donatello,Brancusi,Niki de Saint Phalle
+w;Architectes célèbres;architecte;Le Corbusier,Gaudí,Eiffel,Haussmann,Mansart,Zaha Hadid,Frank Gehry,Vauban
+w;Romans classiques;roman;Les Misérables,Madame Bovary,Germinal,Le Rouge et le Noir,Notre-Dame de Paris,Bel-Ami,Candide,L'Étranger
+w;Personnages de Molière;moliere;Harpagon,Tartuffe,Alceste,Scapin,Sganarelle,Argan,Monsieur Jourdain,Dom Juan
+w;Personnages des Misérables;roman_perso;Jean Valjean,Javert,Cosette,Fantine,Gavroche,Marius,Thénardier,Éponine
+w;Mousquetaires et cie;roman_perso;D'Artagnan,Athos,Porthos,Aramis,Milady,Richelieu,Rochefort,Constance
+w;Personnages d'Astérix;bd;Astérix,Obélix,Panoramix,Abraracourcix,Assurancetourix,Idéfix,Bonemine,Agecanonix
+w;Personnages de Tintin;bd;Tintin,Milou,Haddock,Tournesol,Dupond,Castafiore,Nestor,Rastapopoulos
+w;Mythologie romaine;dieu;Jupiter,Junon,Minerve,Mars,Vénus,Neptune,Mercure,Vulcain
+w;Créatures marines légendaires;fantastique;Kraken,Sirène,Léviathan,Serpent de mer,Charybde,Scylla,Triton,Nessie
+w;Monstres de cinéma;monstre;Godzilla,King Kong,Dracula,Frankenstein,Alien,Predator,Gremlins,Blob
+w;Héros de légendes;heros_legende;Robin des Bois,Roland,Guillaume Tell,Siegfried,Beowulf,Gilgamesh,Jeanne d'Arc,Vercingétorix
+w;Explorateurs;explorateur;Christophe Colomb,Magellan,Marco Polo,Vasco de Gama,Jacques Cartier,Cook,Amundsen,Livingstone
+w;Astronautes et pionniers de l'espace;espace;Gagarine,Armstrong,Aldrin,Thomas Pesquet,Jean-Loup Chrétien,Valentina Terechkova,Laïka,Claudie Haigneré
+w;Missions spatiales;espace;Apollo,Spoutnik,Gemini,Rosetta,Voyager,Curiosity,Hubble,Artemis
+w;Révolution française;histoire;Bastille,Sans-culotte,Guillotine,Terreur,Robespierre,Danton,Marat,Jeu de paume
+w;Napoléon;histoire;Austerlitz,Waterloo,Joséphine,Sainte-Hélène,Grande Armée,Code civil,Bicorne,Elbe
+w;Guerres et batailles;bataille;Verdun,Marignan,Alésia,Hastings,Trafalgar,Stalingrad,Azincourt,Valmy
+w;Préhistoire;prehistoire;Silex,Grotte,Mammouth,Biface,Néandertal,Lascaux,Menhir,Dolmen
+w;Vikings;viking;Drakkar,Jarl,Valhalla,Rune,Hache,Skald,Berserker,Thing
+w;Japon traditionnel;japon;Samouraï,Ninja,Geisha,Kimono,Katana,Shogun,Origami,Bonsaï
+w;Chine;chine;Grande Muraille,Dragon,Lanterne,Calligraphie,Kung-fu,Panda,Jade,Thé vert
+w;Égypte – objets;egypte;Ankh,Obélisque,Scarabée,Canope,Pschent,Uræus,Sphinx,Papyrus
+w;Mots de la religion;religion;Prière,Pèlerinage,Jeûne,Offrande,Bénédiction,Prophète,Miracle,Paradis
+w;Mobilier d'église;religion_lieu;Autel,Chaire,Bénitier,Confessionnal,Vitrail,Orgue,Clocher,Crypte
+w;Architecture d'un château fort;moyenage;Donjon,Créneau,Douve,Meurtrière,Mâchicoulis,Herse,Courtine,Barbacane
+w;Jeux de plage;vacances;Frisbee,Beach-volley,Raquettes,Château de sable,Cerf-volant,Pétanque,Bouée,Molkky
+w;Sports de glisse;sport;Skateboard,Roller,Surf,Snowboard,Wakeboard,Bodyboard,Kitesurf,Paddle
+w;Sports de précision;sport;Tir à l'arc,Golf,Pétanque,Billard,Fléchettes,Bowling,Curling,Croquet
+w;Sports de montagne;sport;Alpinisme,Escalade,Ski de randonnée,Parapente,Via ferrata,Trail,Canyoning,Raquettes
+w;Sports olympiques d'été;sport;Natation,Athlétisme,Aviron,Canoë,Cyclisme,Escrime,Judo,Tir
+w;Coups de boxe;sport;Direct,Crochet,Uppercut,Jab,Swing,Esquive,Garde,K.-O.
+w;Figures de patinage;patinage;Axel,Lutz,Salchow,Boucle piquée,Pirouette,Flip,Rittberger,Spirale
+w;Figures de danse;danse_fig;Pointe,Arabesque,Pas chassé,Pirouette,Grand écart,Plié,Entrechat,Porté
+w;Termes de golf;golf;Birdie,Eagle,Bogey,Par,Green,Fairway,Bunker,Putter
+w;Termes de football;foot;Corner,Penalty,Hors-jeu,Coup franc,Tacle,Lucarne,Petit pont,Carton jaune
+w;Termes de basket;basket;Dunk,Panier,Rebond,Dribble,Lancer franc,Écran,Contre,Alley-oop
+w;Jeux de cartes enfantins;jeu;Bataille,Mistigri,Jeu des 7 familles,Pouilleux,Uno,Menteur,Crapette,Dobble
+w;Jeux de café;jeu;Baby-foot,Flipper,Fléchettes,Billard,Belote,Juke-box,Tarot,Dominos
+w;Jeux en ligne et d'écran;jeuvideo;Tetris,Minecraft,Fortnite,Candy Crush,Les Sims,Roblox,Pokémon Go,Angry Birds
+w;Loisirs créatifs;loisir;Tricot,Crochet,Broderie,Scrapbooking,Poterie,Origami,Couture,Mosaïque
+w;Collections;loisir;Timbres,Pièces de monnaie,Cartes postales,Capsules,Fèves,Minéraux,Figurines,Vinyles
+w;Matériel de couture;couture;Aiguille,Fil,Dé à coudre,Bobine,Épingle,Mètre ruban,Patron,Machine à coudre
+w;Mercerie;couture;Bouton,Fermeture éclair,Pression,Ruban,Galon,Biais,Élastique,Velcro
+w;Montres et horloges;horloge;Pendule,Coucou,Sablier,Cadran solaire,Chronomètre,Montre à gousset,Réveil,Horloge comtoise
+w;Lumières de la maison;lumiere;Lampadaire,Applique,Lustre,Plafonnier,Lampe de chevet,Spot,Guirlande lumineuse,Veilleuse
+w;Textile de maison;maison_textile;Rideau,Nappe,Coussin,Tapis,Plaid,Torchon,Housse,Store
+w;Jardin et extérieur;jardin_ext;Pergola,Balancelle,Hamac,Barbecue,Abri de jardin,Bassin,Clôture,Portail
+w;Équipements de sécurité;securite;Extincteur,Détecteur de fumée,Alarme,Caméra,Digicode,Interphone,Coffre-fort,Serrure

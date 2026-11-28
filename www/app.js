@@ -68,6 +68,7 @@
       return [c.t, c.n, c.g, c.w, [...conf]];
     });
     KEYS = list.map(c => c.k);
+    try { if (worker) sendCatsToWorker(); } catch (e) { /* worker pas encore créé */ }
   }
   buildCats();
 
@@ -107,26 +108,55 @@
 
   // ---------- Niveaux ----------
   function hashSeed(a, b) { let h = (a ^ 0x5bd1e995) >>> 0; h = Math.imul(h ^ b, 2654435761) >>> 0; h ^= h >>> 13; return Math.imul(h, 0x85ebca6b) >>> 0; }
-  function prepareLevel(n) {
-    if (S.defs[n]) return S.defs[n];
+  // Génération : dans un Web Worker si possible (niveaux difficiles = plusieurs secondes sur téléphone).
+  let worker = null; const waiting = {};
+  try {
+    worker = new Worker('worker.js');
+    worker.onmessage = (e) => { const m = e.data; if (m.type === 'level') storeLevel(m.n, m.level); else if (m.type === 'error') storeLevel(m.n, null); };
+    worker.onerror = () => { worker = null; for (const n in waiting) genSync(+n); };
+  } catch (e) { worker = null; }
+  if (worker) worker.postMessage({ type: 'cats', cats: CATS });
+  function recentIdx() {
     const keyIdx = new Map(KEYS.map((k, i) => [k, i]));
     const recent = [];
     for (const lv of S.history.slice(-Engine.HISTORY_GAMES)) for (const k of lv) if (keyIdx.has(k)) recent.push(keyIdx.get(k));
-    const lv = Engine.generate(CATS, hashSeed(S.installSeed, n), recent);
-    lv.n = n;
-    lv.keys = lv.cats.map(c => KEYS[c.ci]);
-    S.defs[n] = lv;
-    S.history.push(lv.keys);
-    while (S.history.length > Engine.HISTORY_GAMES) S.history.shift();
-    for (const k of lv.keys) S.seen[k] = 1;
-    save();
-    return lv;
+    return recent;
   }
+  function storeLevel(n, lv) {
+    const cbs = waiting[n] || []; delete waiting[n];
+    if (!lv) { genSync(n, cbs); return; }
+    if (!S.defs[n]) {
+      lv.n = n; lv.keys = lv.cats.map(c => KEYS[c.ci]);
+      S.defs[n] = lv;
+      S.history.push(lv.keys);
+      while (S.history.length > Engine.HISTORY_GAMES) S.history.shift();
+      for (const k of lv.keys) S.seen[k] = 1;
+      save();
+    }
+    cbs.forEach(cb => cb(S.defs[n]));
+  }
+  function genSync(n, cbs) {
+    if (cbs) waiting[n] = cbs;
+    setTimeout(() => storeLevel(n, Engine.generate(CATS, hashSeed(S.installSeed, n), recentIdx())), 30);
+  }
+  function requestLevel(n, cb) {
+    if (S.defs[n]) { if (cb) cb(S.defs[n]); return; }
+    if (waiting[n]) { if (cb) waiting[n].push(cb); return; }
+    waiting[n] = cb ? [cb] : [];
+    if (worker) worker.postMessage({ type: 'gen', n, seed: hashSeed(S.installSeed, n), recent: recentIdx() });
+    else genSync(n);
+  }
+  function sendCatsToWorker() { if (worker) worker.postMessage({ type: 'cats', cats: CATS }); }
 
   // ---------- Partie ----------
   let G = null; // session en cours
   function startGame(n, opts = {}) {
-    const level = prepareLevel(n);
+    if (!S.defs[n]) {
+      modal('<h2>Préparation du niveau…</h2><p>Le niveau est vérifié pour être sûr qu’il peut être gagné.</p>', () => {});
+      requestLevel(n, () => { closeModal(); startGame(n, opts); });
+      return;
+    }
+    const level = S.defs[n];
     const resume = !opts.fresh && S.current && S.current.n === n ? S.current : null;
     G = {
       n, level, replay: n < S.level,
@@ -138,6 +168,8 @@
     if (!resume && level.path) { G.plan = level.path.slice(); G.planKey = posKey(G.st); }
     persistGame();
     go('game');
+    // on prépare déjà le niveau suivant en arrière-plan
+    if (n === S.level) setTimeout(() => requestLevel(n + 1), 400);
   }
   function persistGame() { if (G && !G.over) { S.current = { n: G.n, st: G.st, used: G.used, bonus: G.bonus }; save(); } }
   const budget = () => G.level.budget + G.bonus;
@@ -253,7 +285,7 @@
     const longest = Math.max(...words.map(w => w.length), 3);
     let fs = Math.min(cw * 0.21, (cw - 8) / (longest * 0.68));
     if (label.length > 16) fs *= 0.92;
-    return Math.max(10, Math.round(fs));
+    return Math.max(8, Math.round(fs));
   }
   function cardFace(c, cw, extraCls = '', attrs = '') {
     const L = G.level;
@@ -555,8 +587,8 @@
   function totalStars() { return Object.values(S.stars).reduce((a, b) => a + b, 0); }
 
   function renderHome() {
-    let lv;
-    try { lv = prepareLevel(S.level); } catch (e) { lv = null; }
+    const lv = S.defs[S.level] || null;
+    if (!lv) requestLevel(S.level, () => { if (currentScreen === 'home' && !$app.querySelector('.modal')) renderHome(); });
     const cur = S.level;
     const resume = S.current && S.current.n === cur;
     let nodes = '';
@@ -567,7 +599,7 @@
         const d = S.defs[n];
         nodes += `<div class="node past" style="align-self:${side}">${n % 2 ? '' : `<span class="st">${starsTxt(S.stars[n] || 0)}</span>`}<button class="dot" data-play="${n}" ${d ? '' : 'disabled'} aria-label="Rejouer le niveau ${n}">${n}</button>${n % 2 ? `<span class="st">${starsTxt(S.stars[n] || 0)}</span>` : ''}</div>`;
       } else if (n === cur) {
-        nodes += `<div class="node cur" style="align-self:center;flex-direction:column"><button class="dot" data-play="${n}" id="curnode">${n}<small>JOUER</small></button>${lv ? `<span class="meta">${lv.cats.length} catégories · <span class="badge b-${lv.diff}">${lv.diff.toUpperCase()}</span>${lv.locks.some(Boolean) ? ' · cadenas' : ''}</span>` : ''}</div>`;
+        nodes += `<div class="node cur" style="align-self:center;flex-direction:column"><button class="dot" data-play="${n}" id="curnode">${n}<small>JOUER</small></button>${lv ? `<span class="meta">${lv.cats.length} catégories · ${lv.S} emplacements · <span class="badge b-${lv.diff}">${lv.diff.toUpperCase()}</span>${lv.locks.some(Boolean) ? ' · cadenas' : ''}</span>` : '<span class="meta">Préparation du niveau…</span>'}</div>`;
       } else {
         nodes += `<div class="node fut" style="align-self:${side}"><div class="dot">${IC.lock(20)}</div><span class="meta">${n}</span></div>`;
       }
@@ -681,6 +713,6 @@
         <div><b>3.</b> Dans les colonnes, empilez les cartes d’une même catégorie. Une carte catégorie peut se poser sur une carte de sa catégorie, mais rien ne se pose sur une carte catégorie. Une colonne vide accepte n’importe quelle carte.</div>
         <div><b>4.</b> Une colonne avec un <b>cadenas</b> s’ouvre avec la <b>clé de la même couleur</b>, cachée dans une autre colonne.</div>
         <div><b>5.</b> Faites <b>glisser</b> les cartes pour les déplacer. Chaque action coûte un coup, et <b>Annuler ne rend pas les coups</b> : terminez toutes les catégories avant d’être à court.</div>
-      </div><button class="bigbtn" data-m="ok">C’est parti</button>`, () => closeModal());
+      </div><button class="bigbtn" data-m="ok">C’est parti</button>`, () => { closeModal(); if (currentScreen === 'home') renderHome(); });
   }
 })();

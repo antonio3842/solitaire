@@ -21,7 +21,7 @@ MERGE = {
     'espace': 'espace constellation lune planete astro',
     'chimie': 'chimie metal',
     'energie': 'energie carburant',
-    'plante': 'plante fleur',
+    'plante': 'plante fleur arbre_fruit',
     'sport': 'sport athle gym',
     'foot': 'foot sport_obj',
     'musique': 'musique danse',
@@ -48,7 +48,14 @@ MERGE = {
     'mesure': 'mesure meteo_inst',
     'politique': 'politique institution',
     'vacances': 'plage plage_obj vacances voyage camping',
-    'i_sport': 'i_sport i_sport2 i_sportif',
+    'i_sport': 'i_sport i_sport2 i_sportif i_action',
+    'region_food': 'region_food specialite',
+    'spectacle': 'spectacle theatre cirque',
+    'roman': 'roman roman_perso moliere litterature',
+    'bd': 'bd personnage',
+    'jeuvideo': 'jeuvideo',
+    'loisir': 'loisir couture',
+    'i_nature': 'i_nature i_paysage_b',
     'i_visage': 'i_visage i_visage2 i_visage3',
     'i_meteo': 'i_meteo i_meteo2 i_hiver',
     'i_forme': 'i_forme i_forme2',
@@ -59,6 +66,7 @@ MERGE = {
     'i_ciel': 'i_espace i_nuit i_lune',
     'i_fete': 'i_fete i_noel i_halloween',
     'i_lieu': 'i_lieu i_batiment i_paysage',
+    'i_fleur': 'i_fleur i_jardin',
 }
 G = {}
 for big, smalls in MERGE.items():

@@ -5,6 +5,7 @@ Jeu de solitaire à associations, en français, **hors ligne, sans pub et sans a
 ## Règles
 
 - En haut, 3 à 6 **emplacements** (selon le niveau). On y pose une **carte catégorie** (dorée), puis les cartes qui vont avec.
+- Chaque niveau a **plus de catégories que d'emplacements** : +1 à +2 en facile, +2 à +3 en moyen, +3 à +4 en difficile, jusqu'à 9 catégories. Il faut choisir lesquelles poser, et les terminer pour libérer la place.
 - Une catégorie contient de 3 à 8 cartes, soit **uniquement des mots**, soit **uniquement des icônes**.
 - Les cartes se déplacent **uniquement en les faisant glisser** (un simple toucher ne fait rien, sauf sur la pioche et en mode Joker).
 - Dans les colonnes, on empile des cartes d'une même catégorie. Une **carte catégorie peut se poser sur une carte de sa catégorie**, mais **rien ne se pose sur une carte catégorie**. Une colonne vide accepte n'importe quelle carte.
@@ -12,8 +13,8 @@ Jeu de solitaire à associations, en français, **hors ligne, sans pub et sans a
 - Chaque action coûte 1 coup : piocher, déplacer une carte ou une pile, utiliser une clé.
 - **Outils** : Annuler remet les cartes en place mais **ne rend pas les coups**. Indice et Joker retirent chacun une étoile. Mode zen : coups illimités.
 - Les **clés restent visibles** (couleur et icône) même face cachée dans les colonnes.
-- La difficulté est tirée au hasard à chaque niveau (facile, moyen ou difficile). Chaque niveau est résolu par un solveur avant d'être proposé, et le nombre de coups est fixé de 6 % à 28 % au-dessus de la solution trouvée selon la difficulté. Dès le niveau moyen, il y a plus de catégories que d'emplacements.
-- Une catégorie ne revient pas avant 75 parties. Le pack de base contient 509 catégories : 418 de mots et 91 d'icônes.
+- La difficulté est tirée au hasard à chaque niveau (facile 20 %, moyen 40 %, difficile 40 %). Chaque niveau est résolu par un solveur (recherche en faisceau) avant d'être proposé, et le nombre de coups est fixé de 4 % à 20 % au-dessus de la solution trouvée. Les niveaux sont générés en arrière-plan (`worker.js`) : le suivant est préparé pendant que tu joues.
+- Une catégorie ne revient pas avant 75 parties. Le pack de base contient 735 catégories : 596 de mots et 139 d'icônes.
 
 ## Obtenir l'APK
 

@@ -1,0 +1,89 @@
+w;Desserts au chocolat;sucre;Fondant au chocolat,Mousse au chocolat,Brownie,Profiterole,Moelleux,Truffe,Forêt-noire,Marquise
+w;Tartes;sucre;Tarte aux pommes,Tarte au citron,Tarte aux fraises,Tarte Bourdaloue,Tarte au sucre,Tarte aux myrtilles,Tarte normande,Tarte aux noix
+w;Gâteaux d'anniversaire;sucre;Bougie,Glaçage,Pâte à sucre,Génoise,Ganache,Chantilly,Vermicelles,Nappage
+w;Crèmes et sauces sucrées;sucre;Crème anglaise,Crème pâtissière,Caramel beurre salé,Coulis,Chantilly,Ganache,Crème au beurre,Sabayon
+w;Glaces – parfums;glace;Vanille,Chocolat,Pistache,Fraise,Café,Menthe-chocolat,Rhum-raisin,Stracciatella
+w;Pizzas;pizza;Margherita,Reine,Quatre fromages,Calzone,Napolitaine,Diavola,Hawaïenne,Végétarienne
+w;Sandwichs;sandwich;Jambon-beurre,Croque-monsieur,Club sandwich,Bagel,Pan bagnat,Hot-dog,Panini,Kebab
+w;Salades composées;plat;Niçoise,César,Piémontaise,Taboulé,Coleslaw,Grecque,Lyonnaise,Waldorf
+w;Plats chinois;plat;Canard laqué,Riz cantonais,Nems,Raviolis vapeur,Porc au caramel,Chop suey,Nouilles sautées,Bao
+w;Plats indiens;plat;Curry,Tandoori,Naan,Biryani,Samossa,Dal,Tikka masala,Chutney
+w;Plats du Maghreb;plat;Couscous,Tajine,Pastilla,Chorba,Harira,Méchoui,Brik,Merguez
+w;Plats espagnols;plat;Paella,Tortilla,Gaspacho,Churros,Tapas,Patatas bravas,Jamón,Croquetas
+w;Plats grecs et turcs;plat;Moussaka,Tzatziki,Souvlaki,Gyros,Baklava,Dolma,Pide,Kebab
+w;Plats des Antilles;plat;Accras,Colombo,Boudin créole,Blaff,Féroce d'avocat,Matété,Court-bouillon,Dombré
+w;Fruits des Antilles;fruit;Goyave,Corossol,Pomme-cannelle,Carambole,Fruit à pain,Quenette,Prune de Cythère,Maracudja
+w;Fromages à pâte molle;fromage;Camembert,Brie,Coulommiers,Neufchâtel,Chaource,Saint-Marcellin,Pont-l'évêque,Livarot
+w;Fromages à pâte dure;fromage;Comté,Beaufort,Gruyère,Abondance,Mimolette,Tomme,Salers,Laguiole
+w;Fromages bleus;fromage;Roquefort,Bleu d'Auvergne,Fourme d'Ambert,Gorgonzola,Stilton,Bleu de Gex,Bleu des Causses,Saint-Agur
+w;Vins blancs;vin;Chardonnay,Sauvignon,Riesling,Gewurztraminer,Muscat,Chenin,Viognier,Pinot gris
+w;Vins rouges;vin;Merlot,Cabernet,Pinot noir,Syrah,Grenache,Gamay,Malbec,Mourvèdre
+w;Boissons fraîches;boisson;Limonade,Citronnade,Thé glacé,Sirop,Jus de pomme,Smoothie,Orangeade,Soda
+w;Bières;boisson;Blonde,Brune,Ambrée,Blanche,IPA,Stout,Pils,Triple
+w;Ustensiles de pâtisserie;cuisine_obj;Moule à manqué,Poche à douille,Douille,Emporte-pièce,Pinceau,Corne,Tamis,Rouleau
+w;Petit électroménager;electromenager;Robot pâtissier,Blender,Yaourtière,Friteuse,Gaufrier,Crêpière,Appareil à raclette,Machine à pain
+w;Légumes anciens;legume;Panais,Rutabaga,Topinambour,Crosne,Cerfeuil tubéreux,Oca du Pérou,Chervis,Arroche
+w;Graines;graine;Tournesol,Courge,Lin,Chia,Sésame,Pavot,Quinoa,Fenouil
+w;Condiments;condiment;Cornichon,Câpre,Oignon grelot,Olive,Moutarde,Raifort,Wasabi,Harissa
+w;Piments et poivres;epice;Piment d'Espelette,Poivre noir,Poivre blanc,Baie rose,Cayenne,Jalapeño,Tabasco,Poivre de Sichuan
+w;Sucres et sirops;sucrant;Sucre roux,Cassonade,Sucre glace,Miel,Sirop d'érable,Mélasse,Sirop d'agave,Vergeoise
+w;Riz du monde;riz;Basmati,Thaï,Arborio,Camargue,Riz complet,Riz sauvage,Riz gluant,Carnaroli
+w;Brunch;plat;Pancakes,Œufs Bénédicte,Avocado toast,Bacon,Gaufre,Granola,Muffin,Bagel
+w;Spécialités bretonnes;region_food;Kouign-amann,Far breton,Galette,Cidre,Caramel au beurre salé,Kig ha farz,Palet breton,Chouchen
+w;Spécialités alsaciennes;region_food;Choucroute,Bretzel,Flammekueche,Kouglof,Baeckeoffe,Munster,Spätzle,Bredele
+w;Spécialités provençales;region_food;Ratatouille,Bouillabaisse,Tapenade,Pissaladière,Calisson,Navette,Aïoli,Fougasse
+w;Spécialités lyonnaises;region_food;Quenelle,Cervelas,Praline,Bugne,Cervelle de canut,Tablier de sapeur,Saucisson brioché,Tarte aux pralines
+w;Animaux de la jungle;animal;Jaguar,Toucan,Anaconda,Paresseux,Tapir,Ocelot,Mygale,Grenouille dorée
+w;Animaux du désert;animal;Dromadaire,Chameau,Fennec,Scorpion,Gerboise,Addax,Crotale,Varan
+w;Animaux des récifs;animal;Poisson-clown,Corail,Murène,Hippocampe,Étoile de mer,Poisson-perroquet,Anémone,Poisson-ange
+w;Animaux des abysses;animal;Baudroie,Calmar géant,Poisson-lanterne,Pieuvre Dumbo,Isopode géant,Poisson-vipère,Chimère,Méduse abyssale
+w;Oiseaux d'eau;animal;Canard colvert,Cygne,Héron,Martin-pêcheur,Grèbe,Foulque,Aigrette,Poule d'eau
+w;Animaux à longue queue;animal;Singe-araignée,Kangourou,Écureuil,Lézard,Paon,Rat,Opossum,Gecko
+w;Animaux venimeux;animal;Cobra,Scorpion,Veuve noire,Méduse,Poisson-pierre,Mamba noir,Ornithorynque,Grenouille dorée
+w;Animaux de Madagascar;animal;Lémurien,Fossa,Aye-aye,Tenrec,Caméléon panthère,Indri,Gecko diurne,Mangouste
+w;Animaux de la banquise;animal;Ours polaire,Phoque annelé,Morse,Manchot empereur,Renard polaire,Bœuf musqué,Lièvre arctique,Harfang
+w;Animaux de la mare;animal;Grenouille,Têtard,Libellule,Gerris,Dytique,Triton,Escargot d'eau,Notonecte
+w;Mammifères marins;animal;Dauphin,Baleine,Phoque,Otarie,Morse,Lamantin,Dugong,Orque
+w;Chiens de chasse;animal;Setter,Pointer,Épagneul,Braque,Griffon,Beagle,Basset,Retriever
+w;Chiens de garde;animal;Rottweiler,Dobermann,Berger belge,Dogue allemand,Mastiff,Cane corso,Bouvier bernois,Berger allemand
+w;Petits oiseaux en cage;animal;Canari,Perruche,Inséparable,Diamant mandarin,Calopsitte,Moineau du Japon,Bengali,Serin
+w;Arbres fruitiers;arbre_fruit;Pommier,Poirier,Cerisier,Prunier,Abricotier,Pêcher,Figuier,Oranger
+w;Arbres exotiques;arbre_exo;Baobab,Palmier,Cocotier,Bananier,Manguier,Flamboyant,Eucalyptus,Bambou
+w;Plantes aromatiques du jardin;plante;Lavande,Sauge,Verveine,Mélisse,Origan,Sarriette,Aneth,Cerfeuil
+w;Fleurs de jardin;plante;Hortensia,Dahlia,Glaïeul,Géranium,Lilas,Jasmin,Rhododendron,Camélia
+w;Fleurs à bulbe;plante;Tulipe,Jonquille,Jacinthe,Crocus,Narcisse,Amaryllis,Perce-neige,Iris
+w;Plantes grasses;plante;Cactus,Aloe vera,Agave,Joubarbe,Echeveria,Crassula,Haworthia,Kalanchoe
+w;Plantes carnivores;plante;Dionée,Népenthès,Drosera,Sarracénie,Grassette,Utriculaire,Darlingtonia,Céphalote
+w;Fruits rouges du jardin;fruit;Fraise des bois,Framboise jaune,Groseille à maquereau,Cassis,Mûre de ronce,Myrtille,Arbouse,Amélanche
+w;Champignons vénéneux;champi;Amanite tue-mouches,Amanite phalloïde,Bolet de Satan,Cortinaire,Entolome,Clitocybe,Galère marginée,Lépiote
+w;Météo – vocabulaire;meteo;Anticyclone,Dépression,Front froid,Averse,Éclaircie,Bruine,Rafale,Canicule
+w;Phénomènes lumineux;lumiere;Aurore boréale,Arc-en-ciel,Halo,Mirage,Éclair,Feu de Saint-Elme,Gloire,Rayon vert
+w;Roches volcaniques;chimie;Basalte,Obsidienne,Pierre ponce,Andésite,Tuf,Lapilli,Scorie,Rhyolite
+w;Gemmes et minéraux colorés;gemme;Lapis-lazuli,Malachite,Turquoise,Jade,Onyx,Agate,Citrine,Péridot
+w;Fonds marins;geo_nature;Récif,Abysse,Fosse,Dorsale,Plateau continental,Herbier,Épave,Canyon
+w;Îles grecques;pays;Crète,Rhodes,Corfou,Santorin,Mykonos,Naxos,Paros,Céphalonie
+w;Pays d'Océanie;pays;Australie,Nouvelle-Zélande,Papouasie,Fidji,Samoa,Tonga,Vanuatu,Kiribati
+w;Pays d'Afrique de l'Ouest;pays;Côte d'Ivoire,Ghana,Nigeria,Bénin,Togo,Burkina Faso,Guinée,Niger
+w;Pays d'Afrique de l'Est;pays;Éthiopie,Tanzanie,Ouganda,Rwanda,Somalie,Djibouti,Érythrée,Burundi
+w;Pays d'Asie centrale;pays;Kazakhstan,Ouzbékistan,Kirghizistan,Tadjikistan,Turkménistan,Mongolie,Afghanistan,Azerbaïdjan
+w;Pays des Balkans;pays;Serbie,Croatie,Bosnie,Monténégro,Albanie,Macédoine du Nord,Slovénie,Kosovo
+w;Micro-États;pays;Monaco,Vatican,Andorre,Saint-Marin,Liechtenstein,Malte,Luxembourg,Nauru
+w;Capitales d'Afrique;capitale;Rabat,Alger,Tunis,Dakar,Abidjan,Addis-Abeba,Kinshasa,Pretoria
+w;Capitales d'Asie;capitale;Séoul,Bangkok,Hanoï,Manille,Jakarta,New Delhi,Katmandou,Oulan-Bator
+w;Capitales d'Amérique;capitale;Washington,Mexico,La Havane,Bogota,Lima,Santiago,Caracas,Montevideo
+w;Capitales nordiques et baltes;capitale;Oslo,Stockholm,Helsinki,Copenhague,Reykjavik,Tallinn,Riga,Vilnius
+w;Villes d'Allemagne;ville_de;Munich,Hambourg,Cologne,Francfort,Stuttgart,Dresde,Leipzig,Düsseldorf
+w;Villes du Royaume-Uni;ville_uk;Londres,Manchester,Liverpool,Édimbourg,Glasgow,Birmingham,Oxford,Cambridge
+w;Villes du Canada;ville_ca;Montréal,Toronto,Vancouver,Québec,Calgary,Ottawa,Winnipeg,Halifax
+w;Villes du Maroc;ville_ma;Casablanca,Marrakech,Fès,Tanger,Agadir,Meknès,Essaouira,Ouarzazate
+w;Villes de Bretagne;ville_fr;Rennes,Brest,Quimper,Vannes,Saint-Malo,Lorient,Saint-Brieuc,Morlaix
+w;Villes du Sud de la France;ville_fr;Montpellier,Nîmes,Avignon,Perpignan,Toulon,Aix-en-Provence,Arles,Béziers
+w;Villes de Normandie;ville_fr;Rouen,Caen,Le Havre,Cherbourg,Évreux,Dieppe,Honfleur,Bayeux
+w;Grands lacs du monde;geo_nature;Léman,Titicaca,Baïkal,Victoria,Tanganyika,Supérieur,Michigan,Balaton
+w;Chaînes de montagnes du monde;montagne;Oural,Caucase,Carpates,Apennins,Appalaches,Atlas,Tatras,Dolomites
+w;Massifs de France;montagne;Massif central,Vercors,Chartreuse,Morvan,Cévennes,Mercantour,Écrins,Vanoise
+w;Parcs d'attractions;parc;Disneyland,Parc Astérix,Puy du Fou,Futuroscope,Europa-Park,Port Aventura,Walibi,Vulcania
+w;Musées célèbres;musee;Louvre,Orsay,Prado,British Museum,Uffizi,Rijksmuseum,MoMA,Ermitage
+w;Grandes écoles et universités;ecole_sup;Sorbonne,Polytechnique,Harvard,Oxford,Cambridge,MIT,Stanford,Sciences Po
+w;Merveilles du monde antique;monument;Phare d'Alexandrie,Colosse de Rhodes,Jardins de Babylone,Mausolée,Temple d'Artémis,Statue de Zeus,Pyramide de Khéops
+w;Sites naturels célèbres;geo_nature;Grand Canyon,Chutes du Niagara,Baie d'Halong,Grande Barrière,Mont Saint-Michel,Gorges du Verdon,Uluru,Cap Nord
