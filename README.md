@@ -10,9 +10,10 @@ Jeu de solitaire à associations, en français, **hors ligne, sans pub et sans a
 - Dans les colonnes, on empile des cartes d'une même catégorie. Une **carte catégorie peut se poser sur une carte de sa catégorie**, mais **rien ne se pose sur une carte catégorie**. Une colonne vide accepte n'importe quelle carte.
 - Une colonne avec un **cadenas** s'ouvre avec la **clé de la même couleur**. Les clés sont toujours dans une autre colonne, jamais dans la pioche. Certains niveaux n'ont pas de cadenas.
 - Chaque action coûte 1 coup : piocher, déplacer une carte ou une pile, utiliser une clé.
-- **Outils** : Annuler (gratuit), Indice et Joker (chacun retire une étoile). Mode zen : coups illimités.
-- La difficulté est tirée au hasard à chaque niveau (facile, moyen ou difficile). Chaque niveau est vérifié par un solveur avant d'être proposé.
-- Une catégorie ne revient pas avant 75 parties. Le pack de base contient 510 catégories : 419 de mots et 91 d'icônes.
+- **Outils** : Annuler remet les cartes en place mais **ne rend pas les coups**. Indice et Joker retirent chacun une étoile. Mode zen : coups illimités.
+- Les **clés restent visibles** (couleur et icône) même face cachée dans les colonnes.
+- La difficulté est tirée au hasard à chaque niveau (facile, moyen ou difficile). Chaque niveau est résolu par un solveur avant d'être proposé, et le nombre de coups est fixé de 6 % à 28 % au-dessus de la solution trouvée selon la difficulté. Dès le niveau moyen, il y a plus de catégories que d'emplacements.
+- Une catégorie ne revient pas avant 75 parties. Le pack de base contient 509 catégories : 418 de mots et 91 d'icônes.
 
 ## Obtenir l'APK
 

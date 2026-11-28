@@ -133,8 +133,9 @@
       st: resume ? resume.st : Engine.newState(level),
       used: resume ? resume.used : 0,
       bonus: resume ? resume.bonus : 0,
-      undo: [], sel: null, mode: null, hint: null, over: false,
+      undo: [], sel: null, mode: null, hint: null, over: false, plan: null, planKey: null,
     };
+    if (!resume && level.path) { G.plan = level.path.slice(); G.planKey = posKey(G.st); }
     persistGame();
     go('game');
   }
@@ -171,11 +172,19 @@
     SFX.draw(); afterAction({});
   }
 
+  // L'indice suit un plan complet : tant que le joueur suit les indices, le plan reste cohérent.
+  const posKey = (st) => JSON.stringify([st.cols, st.locks, st.stock, st.waste, st.slots]);
   function useHint() {
     if (G.mode) { G.mode = null; }
-    const m = Engine.hint(G.level, G.st);
+    let m = null;
+    if (G.plan && G.plan.length && G.planKey === posKey(G.st)) m = G.plan.shift();
+    else {
+      const p = Engine.plan(G.level, G.st);
+      if (p) { m = p.shift(); G.plan = p; }
+      else { G.plan = null; m = Engine.hint(G.level, G.st, 1); toast('Ce niveau semble perdu : essayez Rejouer'); }
+    }
     if (!m) { toast('Aucun coup possible'); return; }
-    if (!Engine.winnable(G.level, G.st)) toast('Ce niveau semble perdu : essayez Annuler ou Rejouer');
+    const next = Engine.clone(G.st); Engine.apply(G.level, next, m); G.planKey = posKey(next);
     if (!S.settings.zen) { G.used++; if (G.used === 1) toast('Indice utilisé : une étoile en moins'); }
     G.hint = m; persistGame(); renderGame();
     setTimeout(() => { if (G && G.hint === m) { G.hint = null; renderGame(); } }, 2600);
@@ -198,7 +207,9 @@
   }
   function undo() {
     if (!G.undo.length) { toast('Rien à annuler'); return; }
-    G.st = JSON.parse(G.undo.pop()); G.sel = null; G.mode = null; G.hint = null;
+    // Annuler remet les cartes en place, mais les coups déjà joués restent comptés.
+    const spent = G.st.moves;
+    G.st = JSON.parse(G.undo.pop()); G.st.moves = spent; G.sel = null; G.mode = null; G.hint = null;
     persistGame(); renderGame();
   }
 
@@ -257,7 +268,7 @@
       const fs = Math.max(8, Math.min(cw * 0.15, (cw - 6) / (Math.max(...cat.name.split(" ").map(w => w.length), 4) * 0.78)));
       return `<div class="card cat ${extraCls}" ${attrs} aria-label="Catégorie ${esc(cat.name)}"><span class="tp">${cat.type === 'i' ? 'ICÔNES' : 'MOTS'}</span><span class="nm" style="font-size:${Math.round(fs)}px">${esc(cat.name.toUpperCase())}</span><span class="ct">0 / ${cat.k}</span></div>`;
     }
-    return `<div class="card key ${extraCls}" ${attrs} style="color:${KEY_HEX[c.color]}" aria-label="Clé ${KEY_FR[c.color]}">${IC.key(Math.round(cw * 0.42))}<span>Clé ${KEY_FR[c.color]}</span></div>`;
+    return `<div class="card key ${extraCls}" ${attrs} aria-label="Clé ${KEY_FR[c.color]}"><span style="color:${KEY_HEX[c.color]};display:flex;flex-direction:column;align-items:center;gap:2px">${IC.key(Math.round(cw * 0.42))}<span>Clé ${KEY_FR[c.color]}</span></span></div>`;
   }
   const isHintSrc = (src) => G.hint && G.hint.type === 'move' && G.hint.src.type === src.type && (src.type === 'waste' || (G.hint.src.c === src.c && G.hint.src.i === src.i));
   const isHintDst = (d) => G.hint && G.hint.type === 'move' && G.hint.dst.type === d.type && (d.type === 'slot' ? G.hint.dst.s === d.s : G.hint.dst.c === d.c);
@@ -319,7 +330,13 @@
       let y = 0;
       col.forEach((x, i) => {
         const src = { type: 'col', c, i };
-        if (!x.up) h += `<div class="card down" style="top:${y}px;z-index:${i}"></div>`;
+        if (!x.up) {
+          // les clés restent repérables même face cachée
+          const kc = L.cards[x.id];
+          h += kc.kind === 'key'
+            ? `<div class="card down keyback" style="top:${y}px;z-index:${i};color:${KEY_HEX[kc.color]};border-color:${KEY_HEX[kc.color]}" aria-label="Clé ${KEY_FR[kc.color]} cachée">${IC.key(Math.round(Math.min(cw * 0.32, (x.up ? up : dn) - 2 + 6)))}</div>`
+            : `<div class="card down" style="top:${y}px;z-index:${i}"></div>`;
+        }
         else {
           const movable = !st.locks[c] && Engine.runFrom(L, st, src);
           const cls = (isSel(src) && movable ? 'sel' : '') + (isHintSrc(src) ? ' hint' : '') + (isJok(src) ? ' jok' : '') + (i < n - 1 ? ' cov' : '');
@@ -493,7 +510,7 @@
             // on annule l'échec compté et on reprend
             if (!G.replay) { S.stats.played--; S.stats.lost--; }
             G.over = false;
-            if (k === 'more') G.bonus += 10; else { for (let i = 0; i < 3 && G.undo.length; i++) G.st = JSON.parse(G.undo.pop()); }
+            if (k === 'more') G.bonus += 10; else { const spent = G.st.moves; for (let i = 0; i < 3 && G.undo.length; i++) G.st = JSON.parse(G.undo.pop()); G.st.moves = spent; }
             persistGame(); renderGame();
           }
           if (k === 'map') { G = null; go('home'); }
@@ -655,15 +672,15 @@
   if (!localStorage.getItem(SAVE_KEY)) save();
   go('home', false);
   // aide au premier lancement
-  if (!S.seenTuto2) {
-    S.seenTuto2 = true; save();
+  if (!S.seenTuto3) {
+    S.seenTuto3 = true; save();
     modal(`<h2>Comment jouer</h2>
       <div class="recap" style="font-size:14px;gap:8px">
         <div><b>1.</b> Posez une carte <b>catégorie</b> (dorée) dans un emplacement du haut.</div>
         <div><b>2.</b> Rangez-y les cartes qui vont avec : uniquement des <b>mots</b> ou uniquement des <b>icônes</b>, selon la catégorie.</div>
         <div><b>3.</b> Dans les colonnes, empilez les cartes d’une même catégorie. Une carte catégorie peut se poser sur une carte de sa catégorie, mais rien ne se pose sur une carte catégorie. Une colonne vide accepte n’importe quelle carte.</div>
         <div><b>4.</b> Une colonne avec un <b>cadenas</b> s’ouvre avec la <b>clé de la même couleur</b>, cachée dans une autre colonne.</div>
-        <div><b>5.</b> Faites <b>glisser</b> les cartes pour les déplacer. Chaque action coûte un coup : terminez toutes les catégories avant d’être à court.</div>
+        <div><b>5.</b> Faites <b>glisser</b> les cartes pour les déplacer. Chaque action coûte un coup, et <b>Annuler ne rend pas les coups</b> : terminez toutes les catégories avant d’être à court.</div>
       </div><button class="bigbtn" data-m="ok">C’est parti</button>`, () => closeModal());
   }
 })();

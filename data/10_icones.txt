@@ -35,7 +35,7 @@ i;Maison;i_maison;🛏️,🛋️,🚪,🪑,🚽,🛁,🪞,🪟
 i;Cuisine – objets;i_cuisine;🍴,🥄,🔪,🍳,🥣,🫖,🧂,🥢
 i;Fêtes;i_fete;🎉,🎈,🎁,🎂,🎊,🎆,🪅,🥳
 i;Noël;i_noel;🎄,🎅,⛄,🦌,🔔,🕯️,🎁,🌟
-i;Halloween;i_halloween;🎃,👻,💀,🦇,🕸️,🧙,🧛,🧟
+i;Halloween;fantastique;🎃,👻,💀,🦇,🕸️,🧙,🧛,🧟
 i;Visages joyeux;i_visage;😀,😃,😄,😁,😆,😊,😂,🤣
 i;Visages tristes ou fâchés;i_visage2;😢,😭,😞,😠,😡,😤,😩,🥺
 i;Visages surpris;i_visage3;😮,😲,😱,🤯,😳,😯,🙀,😵
@@ -65,13 +65,13 @@ i;Médecine et santé;i_sante;💊,💉,🩺,🩹,🌡️,🦷,🩸,🧬
 i;Science;i_science;🔬,🔭,🧪,⚗️,🧲,🧫,⚛️,📡
 i;Livres et écriture;i_livre;📕,📗,📘,📙,📚,📖,📜,📝
 i;Courrier et communication;i_courrier;✉️,📨,📮,📦,📞,📠,📢,📣
-i;Cinéma et spectacle;i_spectacle;🎬,🎭,🎤,🎟️,🍿,🎪,🎨,🎞️
+i;Cinéma et spectacle;i_spectacle;🎬,🎭,🎤,🎟️,🍿,🎪,🎥,🎞️
 i;Sécurité;i_securite;🔒,🔓,🔑,🛡️,🚨,🧯,⚠️,🚧
 i;Lumières et feu;i_lumiere;💡,🔦,🕯️,🔥,🏮,🪔,🎇,✨
 i;Nourriture de base;i_base;🍚,🧀,🥚,🥖,🥨,🍯,🥜,🌰
 i;Viandes et poissons;i_viande;🍗,🍖,🥩,🥓,🐟,🍤,🦐,🦪
 i;Sucreries;i_sucrerie;🍬,🍭,🍫,🍿,🍡,🥧,🍧,🍨
-i;Jouets;i_jouet;🧸,🪀,🪁,🎎,🪆,🚂,🎨,🛹
+i;Jouets;i_jouet;🧸,🪀,🪁,🎎,🪆,🎠,🪃,🛹
 i;Plage;i_plage;🏖️,⛱️,🩱,🩴,🐚,🌊,🏄,🦀
 i;Hiver;i_hiver;❄️,⛄,🎿,🧣,🧤,🛷,⛷️,🏂
 i;Jardin;i_jardin;🌱,🌾,🪴,🌻,🐌,🐛,🪱,🧺
@@ -85,7 +85,7 @@ i;Restaurant;i_resto;🍽️,🥂,🍾,🧾,🥗,🍲,🍜,🥘
 i;Bricolage et chantier;i_chantier;🏗️,🧱,🪜,🚜,🦺,⛑️,🪣,🛠️
 i;Pierres et trésors;i_tresor;💎,👑,💍,🏆,🥇,🪙,🔮,📿
 i;Médailles et prix;i_prix;🥇,🥈,🥉,🏆,🏅,🎖️,🎗️,🏵️
-i;Pays : bâtiments du monde;i_lieu;🕍,🛕,🏟️,🎡,🎢,🗻,🌉,🌁
+i;Constructions;i_lieu;🕍,🛕,🏟️,🏛️,⛲,🗻,🌉,🌁
 i;Écoles et études;i_ecole;🎓,🏫,📐,🧮,🖍️,📓,🔢,🔤
 i;Sons et musique;i_son;🎵,🎶,🔔,🔊,📻,🎙️,🎼,🔇
 i;Directions et panneaux;i_panneau;⛔,🚫,🚸,🚳,🚭,♿,🅿️,🚻

@@ -1,5 +1,5 @@
 w;Sports collectifs;sport;Football,Rugby,Basket,Handball,Volley,Hockey,Water-polo,Baseball
-w;Sports de raquette;sport;Tennis,Badminton,Squash,Ping-pong,Padel,Pelote basque,Racquetball,Speedminton
+w;Sports de raquette;sport;Tennis,Badminton,Squash,Ping-pong,Padel,Pelote basque,Pickleball,Jeu de paume
 w;Sports de combat;sport;Boxe,Judo,Karaté,Lutte,Taekwondo,Escrime,Sumo,Kick-boxing
 w;Sports nautiques;sport;Natation,Surf,Voile,Aviron,Kayak,Plongée,Kitesurf,Ski nautique
 w;Sports d'hiver;sport;Ski,Snowboard,Biathlon,Luge,Bobsleigh,Patinage,Curling,Skeleton
@@ -25,7 +25,7 @@ w;Peintres célèbres;peintre;Picasso,Van Gogh,Monet,Renoir,Cézanne,Matisse,Dal
 w;Courants artistiques;art;Impressionnisme,Cubisme,Surréalisme,Baroque,Romantisme,Pop art,Fauvisme,Art nouveau
 w;Matériel de peinture;art_obj;Pinceau,Palette,Chevalet,Toile,Gouache,Aquarelle,Fusain,Pastel
 w;Genres de films;cinema;Comédie,Western,Horreur,Science-fiction,Policier,Documentaire,Animation,Thriller
-w;Métiers du cinéma;cinema;Réalisateur,Acteur,Scénariste,Cadreur,Monteur,Producteur,Cascadeur,Maquilleur
+w;Métiers du cinéma;metier;Réalisateur,Acteur,Scénariste,Cadreur,Monteur,Producteur,Cascadeur,Maquilleur
 w;Genres littéraires;litterature;Roman,Poésie,Théâtre,Nouvelle,Conte,Fable,Essai,Biographie
 w;Écrivains français;ecrivain;Victor Hugo,Molière,Zola,Balzac,Camus,Proust,Voltaire,Flaubert
 w;Personnages de contes;conte;Cendrillon,Blanche-Neige,Pinocchio,Peter Pan,Petit Chaperon rouge,Barbe-Bleue,Raiponce,Petit Poucet

@@ -33,12 +33,14 @@ const Engine = (() => {
   const KEY_COLORS = ['rouge', 'bleu', 'vert'];
   const HISTORY_GAMES = 75;
 
+  /* Plus difficile : plus de catégories que d'emplacements, plus de cartes cachées,
+     et une marge de coups serrée par rapport à la meilleure solution trouvée. */
   const DIFF = {
-    facile:    { extra: [[0, 1]],               k: [3, 5], tab: 0.55, factor: 1.55, locks: [[0, 70], [1, 30]] },
-    moyen:     { extra: [[0, 50], [1, 50]],     k: [4, 6], tab: 0.65, factor: 1.32, locks: [[0, 50], [1, 40], [2, 10]] },
-    difficile: { extra: [[1, 60], [2, 40]],     k: [5, 8], tab: 0.75, factor: 1.15, locks: [[0, 30], [1, 45], [2, 25]] },
+    facile:    { extra: [[0, 40], [1, 60]],         k: [4, 6], tab: 0.62, factor: 1.28, locks: [[0, 45], [1, 55]] },
+    moyen:     { extra: [[1, 60], [2, 40]],         k: [5, 7], tab: 0.72, factor: 1.14, locks: [[0, 30], [1, 45], [2, 25]] },
+    difficile: { extra: [[2, 100]],                 k: [6, 8], tab: 0.80, factor: 1.06, locks: [[0, 15], [1, 45], [2, 40]] },
   };
-  const DIFF_WEIGHTS = [['facile', 35], ['moyen', 40], ['difficile', 25]];
+  const DIFF_WEIGHTS = [['facile', 25], ['moyen', 45], ['difficile', 30]];
 
   // ---------- Choix des catégories ----------
   function chooseCategories(r, CATS, count, recent) {
@@ -310,6 +312,7 @@ const Engine = (() => {
     const st = clone(st0);
     const start = st.moves;
     let sinceProgress = 0, first = null;
+    const path = [];
     for (let step = 0; step < maxSteps; step++) {
       const moves = legalMoves(level, st);
       let best = null, bs = -1;
@@ -319,9 +322,10 @@ const Engine = (() => {
       }
       if (!best) return null;
       if (!first) first = best;
+      path.push(best);
       const res = apply(level, st, best);
       if (!res.ok) return null;
-      if (res.win) return { n: st.moves - start, first };
+      if (res.win) return { n: st.moves - start, first, path };
       if (best.type === 'draw') { if (++sinceProgress > (st.stock.length + st.waste.length) * 2 + 4) return null; }
       else sinceProgress = 0;
     }
@@ -329,15 +333,17 @@ const Engine = (() => {
   }
   const greedySolve = (level, r) => { const x = greedyFrom(level, newState(level), r); return x ? x.n : -1; };
 
-  function solve(level, seed, attempts = 40) {
+  function solveFull(level, seed, attempts = 80) {
     const r = rng(seed ^ 0x9e3779b9);
-    let best = -1;
+    let best = null;
+    const st0 = newState(level);
     for (let a = 0; a < attempts; a++) {
-      const n = greedySolve(level, r);
-      if (n > 0 && (best < 0 || n < best)) best = n;
+      const x = greedyFrom(level, st0, r);
+      if (x && (!best || x.n < best.n)) best = x;
     }
     return best;
   }
+  const solve = (level, seed, attempts) => { const b = solveFull(level, seed, attempts); return b ? b.n : -1; };
 
   /* Génère un niveau jouable. recent = indices de catégories des 75 dernières parties. */
   function generate(CATS, seed, recent = []) {
@@ -351,9 +357,11 @@ const Engine = (() => {
       const C = Math.min(6, S + weighted(r, P.extra));
       const catIdx = chooseCategories(r, CATS, C, recent);
       const deal = buildDeal(r, CATS, diff, S, catIdx);
-      const best = solve(deal, seed + tries * 7919);
-      if (best > 0) {
+      const sol = solveFull(deal, seed + tries * 7919);
+      if (sol) {
+        const best = sol.n;
         deal.seed = seed; deal.diff = diff; deal.solution = best;
+        deal.path = sol.path.map(m => m.type === 'draw' ? { type: 'draw' } : { type: 'move', src: m.src, dst: m.dst });
         deal.budget = Math.ceil(best * P.factor) + 2;
         return deal;
       }
@@ -361,16 +369,19 @@ const Engine = (() => {
     throw new Error('Génération impossible');
   }
 
-  /* Indice : premier coup de la plus courte solution trouvée depuis l'état actuel. */
-  function hint(level, st, attempts = 30) {
+  /* Indice : plus courte solution trouvée depuis l'état actuel (liste de coups), ou null. */
+  function plan(level, st, attempts = 120) {
     const r = rng((st.moves + 1) * 2654435761);
     let best = null;
     for (let a = 0; a < attempts; a++) {
       const x = greedyFrom(level, st, r);
       if (x && (!best || x.n < best.n)) best = x;
     }
-    if (best) return best.first;
-    // aucune solution trouvée : on propose quand même le meilleur coup local
+    return best ? best.path : null;
+  }
+  function hint(level, st, attempts = 30) {
+    const p = plan(level, st, attempts);
+    if (p) return p[0];
     const moves = legalMoves(level, st);
     let m = null, bs = -Infinity;
     for (const mv of moves) { const sc = scoreMove(level, st, mv, () => 0.5); if (sc > bs) { bs = sc; m = mv; } }
@@ -390,6 +401,6 @@ const Engine = (() => {
     return Math.max(1, s);
   }
 
-  return { rng, generate, newState, clone, apply, runFrom, canDrop, legalMoves, jokerTargets, applyJoker, hint, winnable, stars, solve, HISTORY_GAMES, KEY_COLORS };
+  return { rng, generate, newState, clone, apply, runFrom, canDrop, legalMoves, jokerTargets, applyJoker, hint, plan, winnable, stars, solve, HISTORY_GAMES, KEY_COLORS };
 })();
 if (typeof module !== 'undefined') module.exports = Engine;

@@ -16,7 +16,7 @@ w;Papillons;insecte;Machaon,Monarque,Paon du jour,Vulcain,Citron,Morpho,Belle-da
 w;Araignées et cie;arachnide;Tarentule,Mygale,Veuve noire,Scorpion,Tique,Acarien,Faucheux,Épeire
 w;Reptiles;reptile;Serpent,Lézard,Crocodile,Tortue,Iguane,Caméléon,Alligator,Gecko
 w;Serpents;reptile;Cobra,Python,Vipère,Boa,Mamba,Anaconda,Couleuvre,Crotale
-w;Amphibiens;amphibien;Grenouille,Crapaud,Salamandre,Triton,Axolotl,Rainette,Sonneur,Pipa
+w;Amphibiens;amphibien;Grenouille,Crapaud,Salamandre,Triton,Axolotl,Rainette,Têtard,Grenouille verte
 w;Animaux marins;marin;Dauphin,Baleine,Requin,Pieuvre,Méduse,Raie,Orque,Calmar
 w;Requins;marin;Requin blanc,Requin-marteau,Requin-tigre,Requin-baleine,Requin bouledogue,Mako,Grand requin bleu,Roussette
 w;Poissons d'aquarium;aquarium;Guppy,Néon,Scalaire,Combattant,Platy,Discus,Molly,Poisson-clown
@@ -66,5 +66,5 @@ w;Animaux de montagne;montagne_animal;Bouquetin,Chamois,Marmotte,Gypaète,Lagop�
 w;Animaux d'Afrique;afrique_animal;Rhinocéros,Gnou,Okapi,Suricate,Phacochère,Antilope,Buffle,Mandrill
 w;Animaux d'Amérique;amerique_animal;Bison,Tatou,Paresseux,Raton laveur,Coyote,Mouffette,Puma,Alpaga
 w;Animaux d'Asie;asie_animal;Panda,Tigre du Bengale,Yack,Dragon de Komodo,Tapir,Orang-outan,Pangolin,Gibbon
-w;Animaux à carapace;carapace;Tortue,Tatou,Homard,Crabe,Escargot,Pangolin,Scarabée,Bernard-l'ermite
+w;Animaux à carapace;carapace;Tortue,Tatou,Escargot,Pangolin,Scarabée,Bernard-l'ermite,Coccinelle,Hanneton
 w;Animaux à plumes noires;noir_animal;Corbeau,Corneille,Merle,Choucas,Freux,Cygne noir,Cormoran,Martinet

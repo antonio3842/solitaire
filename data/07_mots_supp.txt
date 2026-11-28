@@ -3,7 +3,7 @@ w;Desserts de grand-mère;dessert;Riz au lait,Crème caramel,Île flottante,Œuf
 w;Apéritif;apero;Olives,Tapenade,Houmous,Toasts,Gougères,Verrines,Cacahuètes,Saucisson
 w;Barbecue;barbecue;Brochette,Merguez,Charbon,Grille,Pince,Marinade,Côtelette,Allume-feu
 w;Pique-nique;piquenique;Nappe,Panier,Sandwich,Thermos,Glacière,Couverture,Salade composée,Gobelet
-w;Fruits à noyau;fruit;Pêche,Nectarine,Brugnon,Abricot,Mirabelle,Reine-claude,Olive,Datte
+w;Fruits à noyau;fruit;Pêche,Nectarine,Brugnon,Abricot,Mirabelle,Reine-claude,Cerise,Prune
 w;Légumes du soleil;legume;Tomate,Aubergine,Poivron,Courgette,Artichaut,Fenouil,Ail,Oignon
 w;Choux;legume;Chou-fleur,Brocoli,Chou rouge,Chou de Bruxelles,Chou frisé,Chou chinois,Chou-rave,Romanesco
 w;Animaux qui volent;vol_animal;Chauve-souris,Libellule,Abeille,Aigle,Hirondelle,Écureuil volant,Poisson volant,Coccinelle
@@ -13,7 +13,7 @@ w;Lieux de vacances;vacances;Plage,Montagne,Campagne,Croisière,Club,Camping,Tha
 w;Attractions de fête foraine;foraine;Grande roue,Manège,Autos tamponneuses,Train fantôme,Barbe à papa,Pêche aux canards,Chenille,Montagnes russes
 w;Mariage;mariage;Mariée,Témoin,Alliance,Voile,Dragées,Pièce montée,Bouquet,Lune de miel
 w;Noël – personnages;noel;Père Noël,Lutin,Renne,Rodolphe,Bonhomme de neige,Ange,Rois mages,Mère Noël
-w;Halloween;halloween;Citrouille,Fantôme,Sorcière,Squelette,Chauve-souris,Bonbons,Momie,Toile d'araignée
+w;Halloween;fantastique;Citrouille,Fantôme,Sorcière,Squelette,Chauve-souris,Bonbons,Momie,Toile d'araignée
 w;Pâques;paques;Œuf,Cloche,Lapin,Chocolat,Poussin,Agneau,Chasse aux œufs,Rameaux
 w;Chasse au trésor;tresor;Carte,Coffre,Énigme,Indice,Boussole,Pelle,Croix,Pièces d'or
 w;Fromages de chèvre;fromage;Crottin,Valençay,Sainte-Maure,Rocamadour,Pélardon,Picodon,Chabichou,Selles-sur-Cher

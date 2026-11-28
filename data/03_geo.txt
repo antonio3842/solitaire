@@ -22,7 +22,7 @@ w;Fleuves du monde;fleuve;Nil,Amazone,Mississippi,Yangtsé,Danube,Gange,Mékong,
 w;Montagnes et massifs;montagne;Alpes,Pyrénées,Vosges,Jura,Himalaya,Andes,Rocheuses,Atlas
 w;Sommets célèbres;montagne;Everest,Mont Blanc,Cervin,Kilimandjaro,Aconcagua,K2,Mont McKinley,Elbrouz
 w;Océans et mers;mer;Atlantique,Pacifique,Indien,Arctique,Méditerranée,Manche,Baltique,Mer Rouge
-w;Continents;continent;Europe,Afrique,Asie,Amérique,Océanie,Antarctique,Eurasie,Amérique du Sud
+w;Continents;continent;Europe,Afrique,Asie,Amérique,Océanie,Antarctique
 w;Monuments de Paris;monument;Tour Eiffel,Louvre,Arc de Triomphe,Sacré-Cœur,Notre-Dame,Panthéon,Invalides,Opéra Garnier
 w;Monuments du monde;monument;Colisée,Taj Mahal,Big Ben,Pyramides,Machu Picchu,Statue de la Liberté,Grande Muraille,Acropole
 w;Châteaux de la Loire;chateau;Chambord,Chenonceau,Amboise,Blois,Cheverny,Azay-le-Rideau,Villandry,Chinon
@@ -33,12 +33,11 @@ w;Langues régionales;langue;Breton,Basque,Occitan,Alsacien,Corse,Catalan,Créol
 w;Monnaies;monnaie;Euro,Dollar,Yen,Livre,Franc suisse,Rouble,Roupie,Yuan
 w;Points cardinaux et repères;orientation;Nord,Sud,Est,Ouest,Nord-Est,Sud-Ouest,Zénith,Nadir
 w;Lignes imaginaires;geo_terme;Équateur,Méridien,Tropique,Parallèle,Latitude,Longitude,Cercle polaire,Antiméridien
-w;Spécialités par ville;specialite;Calisson,Bêtise,Nougat,Canelé,Quenelle,Bouchon,Kouign-amann,Macaron
-w;Départements d'outre-mer;outremer;Martinique,Guadeloupe,Guyane,La Réunion,Mayotte,Saint-Pierre,Wallis,Polynésie
+w;Outre-mer français;outremer;Martinique,Guadeloupe,Guyane,La Réunion,Mayotte,Saint-Pierre,Wallis,Polynésie
 w;Quartiers de Paris;quartier;Montmartre,Marais,Bastille,Belleville,Pigalle,Saint-Germain,Bercy,Montparnasse
 w;Stations de ski;ski;Chamonix,Courchevel,Val-d'Isère,Tignes,Méribel,Avoriaz,Les Arcs,La Plagne
 w;Plages célèbres;plage;Copacabana,Waikiki,Bondi,Biarritz,Deauville,Saint-Tropez,Malibu,Ipanema
-w;Lieux de la ville;ville_lieu;Mairie,Gare,Poste,Mairie annexe,Marché,Place,Parc,Médiathèque
+w;Lieux de la ville;ville_lieu;Mairie,Gare,Poste,École,Marché,Place,Parc,Médiathèque
 w;Commerces;commerce;Boulangerie,Boucherie,Pharmacie,Librairie,Fleuriste,Quincaillerie,Épicerie,Pressing
 w;Bâtiments;batiment;Immeuble,Maison,Gratte-ciel,Hangar,Grange,Chalet,Pavillon,Villa
 w;Édifices religieux;religion_lieu;Église,Cathédrale,Mosquée,Synagogue,Temple,Chapelle,Basilique,Pagode

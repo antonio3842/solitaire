@@ -26,7 +26,7 @@ w;Logiciels et applis;appli;Navigateur,Tableur,Traitement de texte,Messagerie,An
 w;Réseaux et sites;web;Moteur de recherche,Blog,Forum,Wiki,Boutique en ligne,Réseau social,Webmail,Podcast
 w;Jouets;jouet;Poupée,Peluche,Toupie,Yo-yo,Cerf-volant,Ballon,Billes,Puzzle
 w;Jeux de société;jeu;Monopoly,Scrabble,Échecs,Dames,Cluedo,Uno,Trivial Pursuit,Dominos
-w;Pièces d'échecs;echecs;Roi,Dame,Tour,Fou,Cavalier,Pion,Échiquier,Roque
+w;Pièces d'échecs;echecs;Roi,Dame,Tour,Fou,Cavalier,Pion
 w;Jeux de cartes;carte_jeu;Belote,Tarot,Poker,Bridge,Bataille,Solitaire,Rami,Président
 w;Cartes à jouer;carte_jeu;As,Roi,Dame,Valet,Joker,Cœur,Pique,Trèfle
 w;Jeux de cour d'école;cour;Marelle,Chat perché,Cache-cache,Corde à sauter,Billes,Élastique,Ballon prisonnier,Un deux trois soleil
@@ -48,7 +48,7 @@ w;Formes géométriques;forme;Cercle,Carré,Triangle,Rectangle,Losange,Hexagone,
 w;Solides;forme;Cube,Sphère,Cylindre,Cône,Pyramide,Prisme,Tétraèdre,Pavé
 w;Unités de mesure;unite;Mètre,Litre,Gramme,Seconde,Ampère,Kelvin,Watt,Volt
 w;Instruments de mesure;mesure;Thermomètre,Balance,Chronomètre,Baromètre,Règle,Boussole,Compteur,Sablier
-w;Jours de la semaine;temps;Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche,Week-end
+w;Jours de la semaine;temps;Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche
 w;Mois de l'année;temps;Janvier,Février,Mars,Avril,Mai,Juin,Juillet,Août
 w;Durées;duree;Seconde,Minute,Heure,Jour,Semaine,Mois,Année,Siècle
 w;Chiffres romains;nombre;I,V,X,L,C,D,M,IV
@@ -66,7 +66,7 @@ w;Visage;corps;Nez,Bouche,Œil,Oreille,Front,Joue,Menton,Sourcil
 w;Organes;organe;Cœur,Poumon,Foie,Rein,Estomac,Cerveau,Intestin,Pancréas
 w;Os du corps;os;Fémur,Tibia,Crâne,Côte,Vertèbre,Clavicule,Omoplate,Rotule
 w;Doigts et ongles;doigt;Pouce,Index,Majeur,Annulaire,Auriculaire,Ongle,Phalange,Jointure
-w;Cinq sens;sens;Vue,Ouïe,Odorat,Goût,Toucher,Regard,Écoute,Saveur
+w;Cinq sens;sens;Vue,Ouïe,Odorat,Goût,Toucher
 w;Émotions;emotion;Joie,Tristesse,Colère,Peur,Surprise,Dégoût,Fierté,Jalousie
 w;Qualités;qualite;Gentil,Honnête,Courageux,Patient,Généreux,Loyal,Curieux,Drôle
 w;Défauts;defaut;Paresseux,Jaloux,Avare,Égoïste,Menteur,Orgueilleux,Impatient,Têtu

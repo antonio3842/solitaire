@@ -2,15 +2,15 @@ w;Fruits du verger;fruit;Pomme,Poire,Cerise,Prune,Abricot,Pêche,Coing,Mirabelle
 w;Fruits exotiques;fruit;Mangue,Ananas,Papaye,Litchi,Goyave,Fruit de la passion,Kiwi,Banane
 w;Agrumes;fruit;Citron,Orange,Pamplemousse,Mandarine,Clémentine,Kumquat,Bergamote,Cédrat
 w;Fruits rouges;fruit;Fraise,Framboise,Groseille,Myrtille,Mûre,Cassis,Airelle,Canneberge
-w;Légumes verts;legume;Courgette,Haricot vert,Brocoli,Épinard,Petit pois,Concombre,Poireau,Céleri
+w;Légumes verts;legume;Blette,Haricot vert,Brocoli,Épinard,Petit pois,Concombre,Poireau,Céleri
 w;Légumes racines;legume;Carotte,Navet,Radis,Betterave,Panais,Rutabaga,Topinambour,Salsifis
 w;Salades;legume;Laitue,Roquette,Mâche,Frisée,Scarole,Batavia,Endive,Cresson
-w;Courges;legume;Potiron,Citrouille,Butternut,Potimarron,Pâtisson,Coloquinte,Giraumon,Spaghetti
+w;Courges;legume;Potiron,Citrouille,Butternut,Potimarron,Pâtisson,Coloquinte,Giraumon,Courge musquée
 w;Champignons;champi;Cèpe,Girolle,Morille,Truffe,Pleurote,Shiitaké,Trompette,Coulemelle
 w;Fromages français;fromage;Camembert,Brie,Roquefort,Comté,Reblochon,Munster,Cantal,Beaufort
-w;Fromages étrangers;fromage;Mozzarella,Parmesan,Gouda,Cheddar,Feta,Gorgonzola,Emmental,Ricotta
+w;Fromages étrangers;fromage;Mozzarella,Parmesan,Gouda,Cheddar,Feta,Gorgonzola,Manchego,Ricotta
 w;Pâtes;pates;Spaghetti,Penne,Tagliatelle,Farfalle,Lasagne,Fusilli,Macaroni,Ravioli
-w;Pains;pain;Baguette,Ficelle,Fougasse,Brioche,Pain de mie,Bâtard,Ciabatta,Pita
+w;Pains;pain;Baguette,Ficelle,Fougasse,Pain complet,Pain de mie,Bâtard,Ciabatta,Pita
 w;Viennoiseries;viennoiserie;Croissant,Pain au chocolat,Chausson aux pommes,Pain aux raisins,Chouquette,Kouign-amann,Brioche suisse,Torsade
 w;Pâtisseries;patisserie;Éclair,Religieuse,Mille-feuille,Paris-Brest,Tarte Tatin,Opéra,Fraisier,Saint-Honoré
 w;Desserts glacés;dessert;Sorbet,Granité,Vacherin,Esquimau,Sundae,Parfait,Cornet,Omelette norvégienne
@@ -19,9 +19,9 @@ w;Épices;epice;Cannelle,Cumin,Curcuma,Paprika,Muscade,Gingembre,Safran,Cardamom
 w;Herbes aromatiques;herbe;Basilic,Persil,Thym,Romarin,Ciboulette,Coriandre,Menthe,Estragon
 w;Sauces;sauce;Mayonnaise,Ketchup,Béarnaise,Vinaigrette,Pesto,Hollandaise,Aïoli,Moutarde
 w;Plats régionaux;plat;Cassoulet,Choucroute,Bouillabaisse,Tartiflette,Raclette,Ratatouille,Pot-au-feu,Aligot
-w;Plats italiens;plat_monde;Pizza,Risotto,Lasagnes,Osso buco,Carpaccio,Gnocchi,Tiramisu,Minestrone
-w;Plats japonais;plat_monde;Sushi,Ramen,Tempura,Yakitori,Udon,Onigiri,Gyoza,Miso
-w;Plats mexicains;plat_monde;Tacos,Burrito,Enchilada,Quesadilla,Guacamole,Nachos,Fajitas,Chili
+w;Plats italiens;plat_monde;Pizza,Risotto,Lasagnes,Osso buco,Carpaccio,Gnocchi,Saltimbocca,Minestrone
+w;Plats japonais;plat_monde;Sushi,Ramen,Tempura,Yakitori,Udon,Onigiri,Gyoza,Soupe miso
+w;Plats mexicains;plat_monde;Tacos,Burrito,Enchilada,Quesadilla,Guacamole,Nachos,Fajitas,Chili con carne
 w;Charcuterie;charcuterie;Saucisson,Jambon,Pâté,Rillettes,Chorizo,Andouille,Boudin,Lardons
 w;Poissons de mer;poisson;Cabillaud,Sole,Bar,Dorade,Thon,Sardine,Maquereau,Merlu
 w;Poissons d'eau douce;poisson;Truite,Brochet,Carpe,Perche,Sandre,Silure,Gardon,Tanche
@@ -34,8 +34,8 @@ w;Cocktails;boisson_alc;Mojito,Margarita,Spritz,Piña colada,Cosmopolitan,Daïqu
 w;Vins et appellations;vin;Bordeaux,Bourgogne,Chablis,Beaujolais,Sancerre,Muscadet,Champagne,Côtes-du-Rhône
 w;Ustensiles de cuisine;ustensile;Louche,Fouet,Spatule,Passoire,Écumoire,Rouleau à pâtisserie,Économe,Râpe
 w;Électroménager de cuisine;electromenager;Four,Micro-ondes,Réfrigérateur,Lave-vaisselle,Grille-pain,Bouilloire,Mixeur,Cafetière
-w;Vaisselle;vaisselle;Assiette,Bol,Tasse,Verre,Carafe,Saladier,Soucoupe,Plat
-w;Couverts;couvert;Fourchette,Couteau,Cuillère,Petite cuillère,Baguettes,Pince à escargot,Fourchette à huître,Couteau à beurre
+w;Vaisselle;vaisselle;Assiette,Bol,Tasse,Verre,Carafe,Saladier,Soucoupe,Ramequin
+w;Couverts;couvert;Fourchette,Couteau,Cuillère,Petite cuillère,Fourchette à dessert,Pince à escargot,Fourchette à huître,Couteau à beurre
 w;Modes de cuisson;cuisson;Bouillir,Griller,Rôtir,Frire,Mijoter,Braiser,Pocher,Sauter
 w;Repas de la journée;repas;Petit-déjeuner,Déjeuner,Goûter,Dîner,Souper,Brunch,Collation,Apéritif
 w;Desserts du monde;dessert_monde;Baklava,Churros,Cheesecake,Brownie,Panna cotta,Mochi,Strudel,Pavlova
