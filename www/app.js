@@ -271,7 +271,7 @@
     const jokSet = G.mode === 'joker' ? Engine.jokerTargets(L, st) : [];
     const isJok = (src) => jokSet.some(x => x.src.type === src.type && (src.type === 'waste' || (x.src.c === src.c && x.src.i === src.i)));
     const left = movesLeft();
-    let h = `<div class="screen" style="background:${S.settings.felt}">
+    let h = `<div class="screen game" style="background:${S.settings.felt}">
       <div class="topbar">
         <button class="iconbtn" data-act="pause" aria-label="Pause">${IC.back}</button>
         <div class="lvl"><div class="f">Niveau ${G.n}${G.replay ? ' · rejeu' : ''}</div><span class="badge b-${L.diff}">${L.diff.toUpperCase()}</span></div>
@@ -379,6 +379,7 @@
     if (!G || $app.querySelector('.modal') || currentScreen !== 'game') return;
     const pickEl = e.target.closest('[data-pick]');
     press = { x: e.clientX, y: e.clientY, pickEl, target: e.target, id: e.pointerId };
+    if (pickEl && e.pointerType !== 'mouse') e.preventDefault();
   }
   function pointerMove(e) {
     if (!press || press.id !== e.pointerId) return;
@@ -425,7 +426,7 @@
     if (p.pickEl) return onTapPick(parsePick(p.pickEl.dataset.pick));
     if (G.mode) { G.mode = null; renderGame(); }
   }
-  document.addEventListener('pointerdown', pointerDown);
+  document.addEventListener('pointerdown', pointerDown, { passive: false });
   document.addEventListener('pointermove', pointerMove, { passive: false });
   document.addEventListener('pointerup', pointerUp);
   document.addEventListener('pointercancel', () => { if (drag) { drag.ghost.remove(); drag = null; renderGame(); } press = null; });
